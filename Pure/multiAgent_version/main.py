@@ -7,7 +7,9 @@ from Pure.multiAgent_version.Agent_with_history import Agent, check_ollama_model
 from prompts import *
 from solve_question import handle_research, handle_calculations, MODEL
 from Pure.questions.question_bank import load_questions
-from metric_collection import metrics_logger
+from Pure.shared.metric_collection import metrics_logger
+
+import Pure.shared.sharedVariables as sv
 
 def verify_answer(generated_answer, question_data):
     if not generated_answer or generated_answer == "#not_good":
@@ -92,11 +94,12 @@ async def process_question_bank(input_file: str, output_file: str, metrics_file:
 
 
 if __name__ == "__main__":
+
     BASE_DIR = Path(__file__).resolve().parent
 
-    input_bank = BASE_DIR.parent / "questions" / "Mathematics" / "AQUARAT_abridged.json"
+    input_bank = BASE_DIR.parent / "questions" / sv.QUESTION_DIRECTORY / f"{sv.DATASET}_abridged.json"
 
-    output_results = BASE_DIR / "Results" / "solved_results_AQUARAT_multiagent.json"
-    output_metrics = BASE_DIR / "Results" / "system_metrics_AQUARAT_multiagent.json"
+    output_results = BASE_DIR / "Results" / sv.COMPUTER / f"{sv.DATASET}_results_multiagent.json"
+    output_metrics = BASE_DIR / "Results" / sv.COMPUTER / f"{sv.DATASET}_metrics_multiagent.json"
 
     asyncio.run(process_question_bank(str(input_bank),str(output_results),str(output_metrics)))

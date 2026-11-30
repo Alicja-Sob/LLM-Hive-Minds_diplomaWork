@@ -1,4 +1,3 @@
-import random
 import json
 import asyncio
 from datetime import datetime
@@ -7,19 +6,16 @@ from Pure.multiAgent_version.Agent import Agent, check_ollama_model, quit_ollama
 from Pure.questions.question_bank import get_chosen_question
 from prompt import *
 
-
 from pathlib import Path
 from Pure.questions.question_bank import load_questions
-from Pure.multiAgent_version.metric_collection import metrics_logger
+from Pure.shared.metric_collection import metrics_logger
 
-#
-# technically the thesis description at mojaPG says 'single model'
-# literally everything else is about agents and not just models though
-# hence a single agent version and not a single model version
+import Pure.shared.sharedVariables as sv
 
 EVALUATION_RUNS=2
 
-AGENT_MODEL = "llama3.1:8b"
+# qwen2, qwen3, phi-mini, llama3.1 - tested out, but qwen chosen
+AGENT_MODEL = "qwen3:8b"
 
 CONSOLE_LOGS = True
 QUESTION_BANK = True
@@ -204,9 +200,11 @@ if __name__ == "__main__":
 
     BASE_DIR = Path(__file__).resolve().parent
 
-    input_bank = (BASE_DIR.parent / "questions"  / "Mathematics"  / "AQUARAT_abridged.json")
+    input_bank = BASE_DIR.parent / "questions" / sv.QUESTION_DIRECTORY / f"{sv.DATASET}_abridged.json"
 
-    output_results = (BASE_DIR / "Results" / "solved_results_AQUARAT_single_agent.json")
-    output_metrics = ( BASE_DIR / "Results"  / "system_metrics_AQUARAT_single_agent.json")
+    output_results = BASE_DIR / "Results" / sv.COMPUTER / f"{sv.DATASET}_results_multiagent.json"
+    output_metrics = BASE_DIR / "Results" / sv.COMPUTER / f"{sv.DATASET}_metrics_multiagent.json"
 
-    asyncio.run(process_question_bank(input_file=str(input_bank),output_file=str(output_results),metrics_file=str(output_metrics)))
+    asyncio.run(process_question_bank(str(input_bank),str(output_results),str(output_metrics)))
+
+# TODO: MAKE A COMPLETELY DISTRIUBTED (SO THAT EACH AGENT CAN WORK ON SEPERATE COMPUTER) VERSION!!!!!
