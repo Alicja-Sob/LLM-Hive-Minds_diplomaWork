@@ -2,8 +2,6 @@ import json
 import os
 from itertools import groupby
 
-# TODO: add ability to choose which question bank (s?) to use without changing it in the code
-
 def load_questions(full_file_name):
     try:
         base_dir = os.path.dirname(__file__)

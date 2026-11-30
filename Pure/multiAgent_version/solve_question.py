@@ -11,17 +11,7 @@ EVALUATION_RUNS = 2
 CALCULATION_RUNS = 3
 MAX_LOOPS = 3
 #different models will produce errors because my hardware is too weak
-MODEL = "qwen2.5:7b"
-
-'''
-MODEL_OLD = "llama3.1:8b"
-MODEL_HEAVY = "deepseek-r1:14b"
-MODEL_REGULAR = "qwen2.5:7b"
-MODEL_REGULAR_LIGHT = "qwen2.5:3b"
-MODEL_LIGHT_ANALYTICAL = "phi4-mini"
-MODEL_LIGHT_KNOWLEDGE = "gemma2:2b"
-'''
-
+MODEL = "qwen3:8b"
 
 CONSOLE_LOGS = True
 QUESTION_BANK = True
