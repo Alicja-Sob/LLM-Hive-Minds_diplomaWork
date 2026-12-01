@@ -2,7 +2,7 @@ import json
 import asyncio
 from datetime import datetime
 
-from Pure.multiAgent_version.Agent import Agent, check_ollama_model, quit_ollama
+from Pure.singleAgent_version.Agent import Agent, check_ollama_model, quit_ollama
 from Pure.questions.question_bank import get_chosen_question
 from prompt import *
 

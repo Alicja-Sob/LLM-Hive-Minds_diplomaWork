@@ -1,17 +1,14 @@
 import random
 import json
 import asyncio
-from datetime import datetime
 from SharedState import SharedState
-from Pure.multiAgent_version.Agent_with_history import Agent, check_ollama_model, quit_ollama
-from Pure.questions.question_bank import get_chosen_question
+from Pure.multiAgent_version.Agent_with_history import Agent
 from prompts import *
 from collections import Counter
+import Pure.shared.sharedVariables as sv
+
 EVALUATION_RUNS = 2
-CALCULATION_RUNS = 3
 MAX_LOOPS = 3
-#different models will produce errors because my hardware is too weak
-MODEL = "qwen3:8b"
 
 CONSOLE_LOGS = True
 QUESTION_BANK = True
@@ -47,7 +44,7 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
         majority_answer, majority_votes = vote_counts.most_common(1)[0]
 
 
-        if majority_votes >= (CALCULATION_RUNS//2) +1 and my_answer == majority_answer and not have_final_answer:
+        if majority_votes >= (sv.CALCULATION_RUNS//2) +1 and my_answer == majority_answer and not have_final_answer:
 
             if CONSOLE_LOGS:
                 print(f"[Worker {worker_id}] I agree with majority ({my_answer}). End of work.")
@@ -55,7 +52,7 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
                 have_final_answer = True
 
 
-        if majority_votes == CALCULATION_RUNS:
+        if majority_votes == sv.CALCULATION_RUNS:
             return my_answer
         if round_num < MAX_LOOPS and not have_final_answer:
             if CONSOLE_LOGS:
@@ -158,12 +155,12 @@ async def handle_calculations( user_input: str, research: str, max_tokens: int,v
     start_input = f"QUESTION: {user_input}\n\nRESEARCH: {research}"
     if version == 1:
         print("No evaluators version")
-        shared_state = SharedState(expected_workers=CALCULATION_RUNS)
+        shared_state = SharedState(expected_workers=sv.CALCULATION_RUNS)
 
         workers = []
-        for i in range(CALCULATION_RUNS):
+        for i in range(sv.CALCULATION_RUNS):
             role = ROLES_CALCULATOR[i % len(ROLES_CALCULATOR)]
-            model = MODEL
+            model = sv.MODEL
             workers.append(Agent(model=model, role=role))
         tasks = [
             run_worker_autonomous(
@@ -172,22 +169,22 @@ async def handle_calculations( user_input: str, research: str, max_tokens: int,v
                 start_input=start_input,
                 shared_state=shared_state,
                 max_tokens=max_tokens
-            ) for i in range(CALCULATION_RUNS)
+            ) for i in range(sv.CALCULATION_RUNS)
         ]
 
 
         final_results = await asyncio.gather(*tasks)
         vote_counts = Counter(final_results)
         majority_answer, majority_votes = vote_counts.most_common(1)[0]
-        if majority_votes>=(CALCULATION_RUNS//2)+1:
+        if majority_votes>=(sv.CALCULATION_RUNS//2)+1:
             return majority_answer
         return "#not_good"
     else:
         print("Evaluators version")
         workers = []
-        for i in range(CALCULATION_RUNS):
+        for i in range(sv.CALCULATION_RUNS):
             role = ROLES_CALCULATOR[i % len(ROLES_CALCULATOR)]
-            model = MODEL
+            model = sv.MODEL
             workers.append(Agent(model=model, role=role))
 
         if CONSOLE_LOGS:
@@ -212,7 +209,7 @@ async def handle_calculations( user_input: str, research: str, max_tokens: int,v
             if CONSOLE_LOGS:
                 print("ANSWERS NOT GOOD ENOUGH. INITIATING REFLEXION FOR ALL WORKERS...")
 
-            tasks = [run_worker_reflexion(workers[i], current_results[i], max_tokens,consensus) for i in range(CALCULATION_RUNS)]
+            tasks = [run_worker_reflexion(workers[i], current_results[i], max_tokens,consensus) for i in range(sv.CALCULATION_RUNS)]
             current_results = await asyncio.gather(*tasks)
             loop_count += 1
 

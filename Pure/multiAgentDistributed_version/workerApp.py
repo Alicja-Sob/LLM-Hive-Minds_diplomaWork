@@ -1,0 +1,82 @@
+import asyncio
+import aiohttp
+import os
+
+from pathlib import Path
+
+from solve_question import run_distributed_worker
+from Agent_with_history import check_ollama_model
+from metric_collection_distr import metrics_logger
+
+import Pure.shared.sharedVariables as sv
+
+
+WORKER_ID = int(os.getenv("WORKER_ID", "0"))
+
+
+async def worker_loop():
+    check_ollama_model(sv.MODEL)
+
+    timeout = aiohttp.ClientTimeout(total=120)
+
+    metrics_data = []
+
+    stop_metrics_event = asyncio.Event()
+
+    metrics_dir = Path(__file__).resolve().parent / "metrics"
+    metrics_file = metrics_dir / f"worker_{WORKER_ID}_metrics.json"
+
+    logger_task = asyncio.create_task(
+        metrics_logger(1.0,metrics_data,stop_metrics_event,include_ollama=True,include_gpu=True,output_file=metrics_file))
+
+    print(f"Starting distributed worker {WORKER_ID}")
+    print(f"[Worker {WORKER_ID}] Metrics will be saved to: {metrics_file}")
+
+    try:
+        connector = aiohttp.TCPConnector(force_close=True)
+
+        async with aiohttp.ClientSession(timeout=timeout,connector=connector) as session:
+
+            while True:
+                url = f"{sv.FASTAPI_URL}/workers/{WORKER_ID}/next-task"
+
+                try:
+                    async with session.get(url) as response:
+                        response.raise_for_status()
+                        task = await response.json()
+
+                except Exception as e:
+                    print(f"[Worker {WORKER_ID}] " f"Server connection error: {e}")
+                    await asyncio.sleep(3)
+                    continue
+
+                if task.get("status") == "no_task":
+                    continue
+
+                run_id = task["run_id"]
+                question = task["question"]
+                research = task["research"]
+
+                print(f"[Worker {WORKER_ID}] " f"Processing experiment {run_id}")
+
+                try:
+                    result = await run_distributed_worker(worker_id=WORKER_ID,run_id=run_id,question=question,research=research,server_url=sv.FASTAPI_URL)
+
+                    print(f"[Worker {WORKER_ID}] "  f"Final answer: {result}")
+
+                except Exception as e:
+                    print(f"[Worker {WORKER_ID}] " f"Experiment failed: {e}")
+
+    finally:
+        stop_metrics_event.set()
+        await logger_task
+
+        print(f"[Worker {WORKER_ID}] "  f"Collected {len(metrics_data)} metric samples.")
+        print(f"[Worker {WORKER_ID}] " f"Metrics saved to: {metrics_file}")
+
+
+if __name__ == "__main__":
+    try:
+        asyncio.run(worker_loop())
+    except KeyboardInterrupt:
+        print(f"Worker {WORKER_ID} stopped.")
