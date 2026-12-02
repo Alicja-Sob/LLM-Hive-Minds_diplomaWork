@@ -1,5 +1,6 @@
 import json
 import asyncio
+import traceback
 import uuid
 import os
 import aiohttp
@@ -49,19 +50,19 @@ async def handle_distributed_calculations(question,research,max_wait_seconds=180
 
             results = data["results"]
             failures = data["failures"]
+            expected_workers = data["expected_workers"]
 
             failed_workers = len(failures)
             completed_workers = len(results) + failed_workers
 
-            # ABORT ONLY WHEN ALL WORKERS HAVE FAILED
-            if failed_workers == sv.CALCULATION_RUNS:
+            if failed_workers >= expected_workers:
                 raise RuntimeError(f"All workers failed for experiment {run_id}. Failures: {failures}")
 
-            if completed_workers == sv.CALCULATION_RUNS:
+            if completed_workers >= expected_workers:
 
                 final_results = [
                     results[str(i)]
-                    for i in range(sv.CALCULATION_RUNS)
+                    for i in range(expected_workers)
                     if str(i) in results
                 ]
 
@@ -79,7 +80,7 @@ async def handle_distributed_calculations(question,research,max_wait_seconds=180
                 f"Waiting for workers: "
                 f"{len(results)} successful, "
                 f"{failed_workers} failed, "
-                f"{sv.CALCULATION_RUNS - completed_workers} remaining"
+                f"{expected_workers - completed_workers} remaining"
             )
 
             await asyncio.sleep(1)
@@ -184,10 +185,13 @@ async def process_question_bank(input_file: str, output_file: str,metrics_file: 
                 error_details = { # just trying to put 'e' in results json usually results in only empty string
                     "exception_type": type(e).__name__,
                     "message": str(e) or repr(e),
-                    #"traceback": traceback.format_exc()
+                    "traceback": traceback.format_exc()
                 }
 
-                print(f"\nERROR processing question {idx + 1}")
+                #print(f"\nERROR processing question {idx + 1}")
+
+                print(f"ERROR processing question {idx + 1}: {type(e).__name__}: {e}")
+                traceback.print_exc()
 
                 results_data.append({
                     "id": idx + 1,
@@ -216,15 +220,12 @@ if __name__ == "__main__":
     input_bank = (BASE_DIR.parent / "questions"  / sv.QUESTION_DIRECTORY  / f"{sv.DATASET}_abridged.json" )
 
     output_results = ( BASE_DIR / "Results" / sv.COMPUTER / f"{sv.DATASET}_results.json")
-    output_metrics = (BASE_DIR / "Results"  / sv.COMPUTER / sv.DATASET / f"{sv.DATASET}_main_metrics.json")
+    output_metrics = ( BASE_DIR / "Results"  / sv.COMPUTER / sv.DATASET / f"{sv.DATASET}_main_metrics.json")
 
     asyncio.run(process_question_bank( str(input_bank),str(output_results),str(output_metrics)))
 
+#TODO: MAKE SURE THIS ACTUALLY WORK AND DOESNT JUST THROW ERORRS
+# TODO: MAKE SURE IT GOES THROUGH QUESTIONS PROPERLY
 
-# TODO: create script or smth to make sure the thing is run in the correct order!!!!!!!!!
-
-
-# TODO: NEED TO MAKE SURE THAT DIFFERENT WORKERS SAVE OCRRECTLY WHEN ON DIFFERENT COMPUTERS
-# TODO: ACTUALLY MAKE SURE THIS WORKS (and doesn't just throw errors for every question)
-
-# todo: add in readme on how to run the dirst version (+ update the models)
+# TODO: !!!! CHECK IF RUNNNIG ONLY TWO WORKERS GETS RID OF THE TIMEOUT ISSUES !!!!
+# IF YES THEN CHECK IF RUNNING 3 ON A SMALLER MODEL DOES TOO

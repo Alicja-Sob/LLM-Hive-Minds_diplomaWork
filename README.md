@@ -24,7 +24,7 @@ Simply run the `main.py` from respective files
 
 The below applications must be run in the specific order:
 
-1. `CoordinationServer.py` (FastAPI server)
+1. `CoordinationServer.py` (FastAPI server) (must be up first)
 2. `main.py`
   with environment variables `FASTAPI_URL=http://127.0.0.1:8000`
 3. `workerApp.py` (worker application, amount depends mostly on how many models can your computers run at once)

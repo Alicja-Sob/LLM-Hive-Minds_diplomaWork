@@ -1,12 +1,14 @@
+
 import asyncio
 import aiohttp
 import os
+import traceback
 
 from pathlib import Path
 
 from Pure.multiAgentDistributed_version.SharedState import SharedState
 from solve_question import run_distributed_worker
-from Agent_with_history import check_ollama_model
+from Pure.multiAgent_version.Agent_with_history import check_ollama_model
 from metric_collection_distr import metrics_logger
 
 import Pure.shared.sharedVariables as sv
@@ -25,6 +27,7 @@ async def worker_loop():
     stop_metrics_event = asyncio.Event()
 
     metrics_dir = Path(__file__).resolve().parent / "Results" / sv.COMPUTER / sv.DATASET
+    metrics_dir.mkdir(parents=True, exist_ok=True)
     metrics_file = metrics_dir / f"{sv.DATASET}_worker{WORKER_ID}_metrics.json"
 
     logger_task = asyncio.create_task(
@@ -47,7 +50,7 @@ async def worker_loop():
                         task = await response.json()
 
                 except Exception as e:
-                    print(f"[Worker {WORKER_ID}] " f"Server connection error: {e}")
+                    print(f"[Worker {WORKER_ID}] Server connection error: {e}")
                     await asyncio.sleep(3)
                     continue
 
@@ -58,20 +61,26 @@ async def worker_loop():
                 question = task["question"]
                 research = task["research"]
 
-                print(f"[Worker {WORKER_ID}] " f"Processing experiment {run_id}")
+                print(f"[Worker {WORKER_ID}] Processing experiment {run_id}")
 
                 try:
                     result = await run_distributed_worker(worker_id=WORKER_ID,run_id=run_id,question=question,research=research,server_url=sv.FASTAPI_URL)
 
-                    print(f"[Worker {WORKER_ID}] "  f"Final answer: {result}")
-
+                    print(f"[Worker {WORKER_ID}] Final answer: {result}")
 
                 except Exception as e:
-                    print(f"[Worker {WORKER_ID}] Experiment failed: {e}")
+                    error_traceback = traceback.format_exc()
+
+                    print(f"\n{'=' * 60}")
+                    print(f"WORKER {WORKER_ID} FAILED")
+                    print(error_traceback)
+                    print(f"{'=' * 60}")
 
                     try:
-                        shared_state = SharedState(expected_workers=sv.CALCULATION_RUNS,run_id=run_id,server_url=sv.FASTAPI_URL)
-                        await shared_state.report_failure(worker_id=WORKER_ID,error=f"{type(e).__name__}: {str(e)}")
+                        shared_state = SharedState(
+                            expected_workers=sv.CALCULATION_RUNS,run_id=run_id,server_url=sv.FASTAPI_URL)
+
+                        await shared_state.report_failure(worker_id=WORKER_ID,error=error_traceback)
 
                     except Exception as report_error:
                         print(f"[Worker {WORKER_ID}] Could not report failure: {report_error}")
@@ -80,8 +89,8 @@ async def worker_loop():
         stop_metrics_event.set()
         await logger_task
 
-        print(f"[Worker {WORKER_ID}] "  f"Collected {len(metrics_data)} metric samples.")
-        print(f"[Worker {WORKER_ID}] " f"Metrics saved to: {metrics_file}")
+        print(f"[Worker {WORKER_ID}] Collected {len(metrics_data)} metric samples.")
+        print(f"[Worker {WORKER_ID}] Metrics saved to: {metrics_file}")
 
 
 if __name__ == "__main__":

@@ -113,10 +113,13 @@ async def report_worker_failure(run_id: str, request: WorkerFailureRequest):
     if not 0 <= request.worker_id < experiment["expected_workers"]:
         raise HTTPException(400, "Invalid worker ID")
 
-    experiment["failures"][request.worker_id] = request.error
     condition = synchronization_conditions[run_id]
 
     async with condition:
+        if request.worker_id in experiment["results"]:
+            raise HTTPException(409, "Worker has already submitted a result")
+
+        experiment["failures"][request.worker_id] = request.error
         condition.notify_all()
 
     return {"status": "failure_received"}
@@ -170,7 +173,6 @@ async def get_next_task(worker_id: int):
         return {"status": "no_task"}
 
 
-
 @app.post("/experiments/{run_id}/rounds/{round_num}/publish")
 async def publish_answer(run_id: str,round_num: int,request: PublishRequest):
     if run_id not in experiments:
@@ -184,10 +186,16 @@ async def publish_answer(run_id: str,round_num: int,request: PublishRequest):
     condition = synchronization_conditions[run_id]
 
     async with condition:
-        board = experiment["boards"][round_num]
-
         if request.worker_id in experiment["failures"]:
             raise HTTPException(409, "Worker has already failed")
+
+        if request.worker_id in experiment["results"]:
+            raise HTTPException(409, "Worker has already completed")
+
+        board = experiment["boards"][round_num]
+
+        if request.worker_id in board:
+            raise HTTPException(409, "Worker has already published in this round")
 
         board[request.worker_id] = {
             "answer": request.answer,
@@ -196,13 +204,27 @@ async def publish_answer(run_id: str,round_num: int,request: PublishRequest):
 
         condition.notify_all()
 
-        await condition.wait_for(lambda: len(set(board.keys()) | set(experiment["failures"].keys())) >= experiment["expected_workers"],timeout=600)
+        await condition.wait_for(
+            lambda: len(
+                set(board.keys())
+                | set(experiment["failures"].keys())
+                | set(experiment["results"].keys())
+            ) >= experiment["expected_workers"],
+            timeout=600
+        )
 
         active_board = {
             worker_id: info
             for worker_id, info in board.items()
             if worker_id not in experiment["failures"]
         }
+
+        for worker_id, answer in experiment["results"].items():
+            if worker_id not in experiment["failures"] and worker_id not in active_board:
+                active_board[worker_id] = {
+                    "answer": answer,
+                    "thought": ""
+                }
 
         return {"board": active_board}
 
@@ -214,7 +236,21 @@ async def submit_final_result(run_id: str,request: FinalResultRequest):
         raise HTTPException(404, "Experiment not found")
 
     experiment = experiments[run_id]
-    experiment["results"][request.worker_id] = request.answer
+
+    if not 0 <= request.worker_id < experiment["expected_workers"]:
+        raise HTTPException(400, "Invalid worker ID")
+
+    condition = synchronization_conditions[run_id]
+
+    async with condition:
+        if request.worker_id in experiment["failures"]:
+            raise HTTPException(409, "Worker has already failed")
+
+        if request.worker_id in experiment["results"]:
+            raise HTTPException(409, "Worker has already submitted a result")
+
+        experiment["results"][request.worker_id] = request.answer
+        condition.notify_all()
 
     return {"status": "received"}
 

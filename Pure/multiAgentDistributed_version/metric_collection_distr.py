@@ -2,6 +2,7 @@ import os
 import asyncio
 import gc
 import json
+import time
 from pathlib import Path
 from datetime import datetime
 
@@ -198,13 +199,31 @@ def get_system_metrics(include_ollama=True, include_gpu=True):
     return metrics
 
 
+
+import tempfile
+
 def save_metrics_file(output_path, metrics_snapshot):
-    temporary_path = output_path.with_suffix(".tmp")
+    output_path = Path(output_path)
+    fd, temporary_name = tempfile.mkstemp(prefix=f"{output_path.stem}_",suffix=".tmp",dir=output_path.parent)
+    temporary_path = Path(temporary_name)
 
-    with open(temporary_path, "w", encoding="utf-8") as f:
-        json.dump( metrics_snapshot, f,indent=4,ensure_ascii=False )
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as f:
+            json.dump(metrics_snapshot,f,indent=4,ensure_ascii=False)
 
-    os.replace(temporary_path, output_path)
+        for attempt in range(5):
+            try:
+                os.replace(temporary_path, output_path)
+                break
+            except PermissionError:
+                if attempt == 4:
+                    raise
+                time.sleep(0.2 * (attempt + 1))
+
+    finally:
+        if temporary_path.exists():
+            temporary_path.unlink()
+
 
 
 async def metrics_logger(interval: float, metrics_list: list,stop_event: asyncio.Event,include_ollama=True,include_gpu=True,output_file=None):
