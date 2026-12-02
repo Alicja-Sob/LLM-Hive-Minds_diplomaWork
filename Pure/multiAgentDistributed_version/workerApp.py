@@ -23,8 +23,8 @@ async def worker_loop():
 
     stop_metrics_event = asyncio.Event()
 
-    metrics_dir = Path(__file__).resolve().parent / "metrics"
-    metrics_file = metrics_dir / f"worker_{WORKER_ID}_metrics.json"
+    metrics_dir = Path(__file__).resolve().parent / "Results" / sv.COMPUTER / sv.DATASET
+    metrics_file = metrics_dir / f"{sv.DATASET}_worker{WORKER_ID}_metrics.json"
 
     logger_task = asyncio.create_task(
         metrics_logger(1.0,metrics_data,stop_metrics_event,include_ollama=True,include_gpu=True,output_file=metrics_file))

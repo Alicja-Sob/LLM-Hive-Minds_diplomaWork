@@ -10,13 +10,14 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from metric_collection_distr import get_system_metrics
 
+import Pure.shared.sharedVariables as sv
 
 server_metrics_data = []
 
-METRICS_DIR = Path(__file__).resolve().parent / "metrics"
+METRICS_DIR = Path(__file__).resolve().parent / "Results" / sv.COMPUTER / sv.DATASET
 METRICS_DIR.mkdir(parents=True, exist_ok=True)
 
-SERVER_METRICS_FILE = METRICS_DIR / "coordination_server_metrics.json"
+SERVER_METRICS_FILE = METRICS_DIR / f"{sv.DATASET}_coordination_server_metrics.json"
 
 stop_server_metrics_event = asyncio.Event()
 server_metrics_task = None

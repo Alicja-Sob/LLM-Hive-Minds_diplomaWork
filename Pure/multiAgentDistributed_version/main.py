@@ -175,19 +175,17 @@ async def process_question_bank(input_file: str, output_file: str,metrics_file: 
 if __name__ == "__main__":
     BASE_DIR = Path(__file__).resolve().parent
 
-#todo: move these to shared?
     input_bank = (BASE_DIR.parent / "questions"  / sv.QUESTION_DIRECTORY  / f"{sv.DATASET}_abridged.json" )
 
-    output_results = ( BASE_DIR / "Results" / sv.COMPUTER / f"{sv.DATASET}_results_multiagent.json")
-    output_metrics = (BASE_DIR / "metrics" / "main_metrics.json")
+    output_results = ( BASE_DIR / "Results" / sv.COMPUTER / f"{sv.DATASET}_results.json")
+    output_metrics = (BASE_DIR / "Results"  / sv.COMPUTER / sv.DATASET / f"{sv.DATASET}_main_metrics.json")
 
     asyncio.run(process_question_bank( str(input_bank),str(output_results),str(output_metrics)))
 
 
-# TODO: INSTEAD OF FOLDERS PER COMPUTER ADD COMPUTER IP OR SMTH TO THE JSON
-# TODO: DATASET FOLDER FOR ALL METRICS
-# computer -> dataset -> all files (metrics_... and results_ names)
-# TODO: ACTUALLY MAKE SURE THIS WOKRS
+# TODO: NEED TO MAKE SURE THAT DIFFERENT WORKERS SAVE OCRRECTLY WHEN ON DIFFERENT COMPUTERS
+# TODO: ACTUALLY MAKE SURE THIS WORKS (and doesn't just throw errors for every question)
+
 # TODO: ERRORS MUST BE CLEAR ABOUT SHOWING WHERE THEY HAPPENED!!!!!!! IN STR NOT JUST EXCEPTION!!!!
 # TODO: FAILED EXPERIMENT LOGS "ERROR" IN JSON AND MOVES ON!!!!!!!
 
