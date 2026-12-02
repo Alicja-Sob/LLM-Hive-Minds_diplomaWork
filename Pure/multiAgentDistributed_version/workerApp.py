@@ -4,6 +4,7 @@ import os
 
 from pathlib import Path
 
+from Pure.multiAgentDistributed_version.SharedState import SharedState
 from solve_question import run_distributed_worker
 from Agent_with_history import check_ollama_model
 from metric_collection_distr import metrics_logger
@@ -64,8 +65,16 @@ async def worker_loop():
 
                     print(f"[Worker {WORKER_ID}] "  f"Final answer: {result}")
 
+
                 except Exception as e:
-                    print(f"[Worker {WORKER_ID}] " f"Experiment failed: {e}")
+                    print(f"[Worker {WORKER_ID}] Experiment failed: {e}")
+
+                    try:
+                        shared_state = SharedState(expected_workers=sv.CALCULATION_RUNS,run_id=run_id,server_url=sv.FASTAPI_URL)
+                        await shared_state.report_failure(worker_id=WORKER_ID,error=f"{type(e).__name__}: {str(e)}")
+
+                    except Exception as report_error:
+                        print(f"[Worker {WORKER_ID}] Could not report failure: {report_error}")
 
     finally:
         stop_metrics_event.set()

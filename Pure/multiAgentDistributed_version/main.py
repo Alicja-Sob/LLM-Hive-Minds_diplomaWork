@@ -17,63 +17,93 @@ from Pure.questions.question_bank import load_questions
 from metric_collection_distr import metrics_logger
 
 
-async def handle_distributed_calculations(question, research, max_wait_seconds=1800):
+async def handle_distributed_calculations(question,research,max_wait_seconds=1800):
+
     run_id = str(uuid.uuid4())
     timeout = aiohttp.ClientTimeout(total=60)
 
-    async with aiohttp.ClientSession(timeout=timeout) as session:
-        async with session.post(
-            f"{sv.FASTAPI_URL}/experiments",
-            json={
-                "run_id": run_id,
-                "question": question,
-                "research": research,
-                "expected_workers": sv.CALCULATION_RUNS
-            }
-        ) as response:
-            response.raise_for_status()
+    try:
 
-    print(f"Created distributed experiment: {run_id}")
-
-    start_time = asyncio.get_running_loop().time()
-
-    while True:
+        # CREATE EXPERIMENT
         async with aiohttp.ClientSession(timeout=timeout) as session:
-            async with session.get(f"{sv.FASTAPI_URL}/experiments/{run_id}/results") as response:
+            async with session.post(
+                f"{sv.FASTAPI_URL}/experiments",
+                json={
+                    "run_id": run_id,
+                    "question": question,
+                    "research": research,
+                    "expected_workers": sv.CALCULATION_RUNS
+                }
+            ) as response:
                 response.raise_for_status()
-                data = await response.json()
 
-        results = data["results"]
+        print(f"Created distributed experiment: {run_id}")
 
-        if len(results) == sv.CALCULATION_RUNS:
-            final_results = [
-                results[str(i)]
-                for i in range(sv.CALCULATION_RUNS)
-            ]
-            break
+        start_time = asyncio.get_running_loop().time()
 
-        elapsed = asyncio.get_running_loop().time() - start_time
+        while True:
+            async with aiohttp.ClientSession(timeout=timeout) as session:
+                async with session.get(f"{sv.FASTAPI_URL}/experiments/{run_id}/results") as response:
+                    response.raise_for_status()
+                    data = await response.json()
 
-        if elapsed > max_wait_seconds:
-            raise TimeoutError(f"Workers did not finish experiment {run_id}")
+            results = data["results"]
+            failures = data["failures"]
 
-        print(f"Waiting for workers: " f"{len(results)}/{sv.CALCULATION_RUNS}")
+            failed_workers = len(failures)
+            completed_workers = len(results) + failed_workers
 
-        await asyncio.sleep(1)
+            # ABORT ONLY WHEN ALL WORKERS HAVE FAILED
+            if failed_workers == sv.CALCULATION_RUNS:
+                raise RuntimeError(f"All workers failed for experiment {run_id}. Failures: {failures}")
 
-    vote_counts = Counter(final_results)
-    majority_answer, majority_votes = vote_counts.most_common(1)[0]
+            if completed_workers == sv.CALCULATION_RUNS:
 
-    if majority_votes >= (sv.CALCULATION_RUNS // 2) + 1:
-        final_answer = majority_answer
-    else:
-        final_answer = "#not_good"
+                final_results = [
+                    results[str(i)]
+                    for i in range(sv.CALCULATION_RUNS)
+                    if str(i) in results
+                ]
 
-    async with aiohttp.ClientSession(timeout=timeout) as session:
-        async with session.delete(f"{sv.FASTAPI_URL}/experiments/{run_id}") as response:
-            response.raise_for_status()
+                if not final_results:
+                    raise RuntimeError(f"No successful worker results for experiment {run_id}")
 
-    return final_answer
+                break
+
+            elapsed = asyncio.get_running_loop().time() - start_time
+
+            if elapsed > max_wait_seconds:
+                raise TimeoutError(f"Workers did not finish experiment {run_id}")
+
+            print(
+                f"Waiting for workers: "
+                f"{len(results)} successful, "
+                f"{failed_workers} failed, "
+                f"{sv.CALCULATION_RUNS - completed_workers} remaining"
+            )
+
+            await asyncio.sleep(1)
+
+        # MAJORITY VOTING USING SUCCESSFUL WORKERS ONLY
+        vote_counts = Counter(final_results)
+        majority_answer, majority_votes = vote_counts.most_common(1)[0]
+        active_workers = len(final_results)
+        required_majority = (active_workers // 2) + 1
+
+        if majority_votes >= required_majority:
+            return majority_answer
+
+        return "#not_good"
+
+    finally:
+        try:
+            async with aiohttp.ClientSession(timeout=timeout) as session:
+                async with session.delete(f"{sv.FASTAPI_URL}/experiments/{run_id}") as response:
+                    if response.status not in (200, 404):
+                        response.raise_for_status()
+
+        except Exception as cleanup_error:
+            print(f"Could not clean up experiment {run_id}: {cleanup_error}")
 
 
 def verify_answer(generated_answer, question_data):
@@ -151,10 +181,18 @@ async def process_question_bank(input_file: str, output_file: str,metrics_file: 
                 })
 
             except Exception as e:
+                error_details = { # just trying to put 'e' in results json usually results in only empty string
+                    "exception_type": type(e).__name__,
+                    "message": str(e) or repr(e),
+                    #"traceback": traceback.format_exc()
+                }
+
+                print(f"\nERROR processing question {idx + 1}")
+
                 results_data.append({
                     "id": idx + 1,
                     "question": question_text,
-                    "error": str(e), # todo: add a string couse the e is ususally empty
+                    "error": error_details,
                     "timestamp": datetime.now().isoformat()
                 })
 
@@ -183,11 +221,10 @@ if __name__ == "__main__":
     asyncio.run(process_question_bank( str(input_bank),str(output_results),str(output_metrics)))
 
 
+# TODO: create script or smth to make sure the thing is run in the correct order!!!!!!!!!
+
+
 # TODO: NEED TO MAKE SURE THAT DIFFERENT WORKERS SAVE OCRRECTLY WHEN ON DIFFERENT COMPUTERS
 # TODO: ACTUALLY MAKE SURE THIS WORKS (and doesn't just throw errors for every question)
 
-# TODO: ERRORS MUST BE CLEAR ABOUT SHOWING WHERE THEY HAPPENED!!!!!!! IN STR NOT JUST EXCEPTION!!!!
-# TODO: FAILED EXPERIMENT LOGS "ERROR" IN JSON AND MOVES ON!!!!!!!
-
 # todo: add in readme on how to run the dirst version (+ update the models)
-# todo: add concise (drop down) list on how many questions each databank has

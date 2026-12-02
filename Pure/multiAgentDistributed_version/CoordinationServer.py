@@ -98,6 +98,30 @@ class FinalResultRequest(BaseModel):
     answer: str
 
 
+class WorkerFailureRequest(BaseModel):
+    worker_id: int
+    error: str
+
+
+@app.post("/experiments/{run_id}/failures")
+async def report_worker_failure(run_id: str, request: WorkerFailureRequest):
+    if run_id not in experiments:
+        raise HTTPException(404, "Experiment not found")
+
+    experiment = experiments[run_id]
+
+    if not 0 <= request.worker_id < experiment["expected_workers"]:
+        raise HTTPException(400, "Invalid worker ID")
+
+    experiment["failures"][request.worker_id] = request.error
+    condition = synchronization_conditions[run_id]
+
+    async with condition:
+        condition.notify_all()
+
+    return {"status": "failure_received"}
+
+
 @app.post("/experiments")
 async def create_experiment(request: ExperimentRequest):
     run_id = request.run_id
@@ -113,7 +137,8 @@ async def create_experiment(request: ExperimentRequest):
         "research": request.research,
         "expected_workers": request.expected_workers,
         "boards": defaultdict(dict),
-        "results": {}
+        "results": {},
+        "failures": {}
     }
 
     synchronization_conditions[run_id] = asyncio.Condition()
@@ -145,6 +170,7 @@ async def get_next_task(worker_id: int):
         return {"status": "no_task"}
 
 
+
 @app.post("/experiments/{run_id}/rounds/{round_num}/publish")
 async def publish_answer(run_id: str,round_num: int,request: PublishRequest):
     if run_id not in experiments:
@@ -160,6 +186,9 @@ async def publish_answer(run_id: str,round_num: int,request: PublishRequest):
     async with condition:
         board = experiment["boards"][round_num]
 
+        if request.worker_id in experiment["failures"]:
+            raise HTTPException(409, "Worker has already failed")
+
         board[request.worker_id] = {
             "answer": request.answer,
             "thought": request.thought
@@ -167,9 +196,15 @@ async def publish_answer(run_id: str,round_num: int,request: PublishRequest):
 
         condition.notify_all()
 
-        await condition.wait_for(lambda: len(board) == experiment["expected_workers"],timeout=600)
+        await condition.wait_for(lambda: len(set(board.keys()) | set(experiment["failures"].keys())) >= experiment["expected_workers"],timeout=600)
 
-        return {"board": dict(board)}
+        active_board = {
+            worker_id: info
+            for worker_id, info in board.items()
+            if worker_id not in experiment["failures"]
+        }
+
+        return {"board": active_board}
 
 
 @app.post("/experiments/{run_id}/results")
@@ -186,6 +221,7 @@ async def submit_final_result(run_id: str,request: FinalResultRequest):
 
 @app.get("/experiments/{run_id}/results")
 async def get_results(run_id: str):
+
     if run_id not in experiments:
         raise HTTPException(404, "Experiment not found")
 
@@ -193,6 +229,7 @@ async def get_results(run_id: str):
 
     return {
         "results": experiment["results"],
+        "failures": experiment["failures"],
         "expected_workers": experiment["expected_workers"]
     }
 

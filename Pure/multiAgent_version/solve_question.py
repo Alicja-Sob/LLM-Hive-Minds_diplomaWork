@@ -35,24 +35,25 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
 
 
         board = await shared_state.publish_and_wait(round_num, worker_id, my_answer, my_thought)
-
-
         all_answers = [info["answer"] for info in board.values()]
 
+        active_workers = len(board)
+        if active_workers == 0:
+            raise RuntimeError("No active workers remain")
 
         vote_counts = Counter(all_answers)
         majority_answer, majority_votes = vote_counts.most_common(1)[0]
 
+        # Calculate majority using only active workers.
+        required_majority = (active_workers // 2) + 1
 
-        if majority_votes >= (sv.CALCULATION_RUNS//2) +1 and my_answer == majority_answer and not have_final_answer:
-
+        if majority_votes >= required_majority and my_answer == majority_answer and not have_final_answer:
             if CONSOLE_LOGS:
                 print(f"[Worker {worker_id}] I agree with majority ({my_answer}). End of work.")
                 #they now publish they old answer to shared state
                 have_final_answer = True
 
-
-        if majority_votes == sv.CALCULATION_RUNS:
+        if majority_votes == active_workers:
             return my_answer
         if round_num < MAX_LOOPS and not have_final_answer:
             if CONSOLE_LOGS:

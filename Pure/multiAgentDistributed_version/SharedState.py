@@ -53,3 +53,15 @@ class SharedState:
 
     async def close(self):
         pass
+
+    async def report_failure(self, worker_id: int, error: str):
+        url = f"{self.server_url}/experiments/{self.run_id}/failures"
+
+        payload = {
+            "worker_id": worker_id,
+            "error": error
+        }
+
+        async with aiohttp.ClientSession(timeout=self.timeout) as session:
+            async with session.post(url, json=payload) as response:
+                response.raise_for_status()

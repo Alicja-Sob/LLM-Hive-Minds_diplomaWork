@@ -10,8 +10,22 @@ and is now further developed for an engineering diploma at that university.
 * __Python__ - main programming language used for developing our system
 * __JSON__ - used for communication with Ollama API and for handling the question bank 
 * [__Ollama__](https://ollama.com/) - allows for the usage of local LLMs
-  * [__Llama3.1:8b__](https://ollama.com/library/llama3.1:8b)
-  * [__qwen2.5:7b__](https://ollama.com/library/qwen2.5:7b) 
-  * [__qwen2.5:3b__](https://ollama.com/library/qwen2.5:3b) 
-  * [__phi4-mini__](https://ollama.com/library/phi4-mini)  
-  * [__gemma2:2b__](https://ollama.com/library/gemma2:2b)
+  * [__qwen3:7b__](https://ollama.com/library/qwen3)
+
+## How to run the app
+
+Set the computer name (for documentation purposes only) and dataset name in the `shared/sharedVariables.py` file
+
+### SingleAgent and non-distributed MultiAgent
+
+Simply run the `main.py` from respective files
+
+### Distributed MultiAgent version
+
+The below applications must be run in the specific order:
+
+1. `CoordinationServer.py` (FastAPI server)
+2. `main.py`
+  with environment variables `FASTAPI_URL=http://127.0.0.1:8000`
+3. `workerApp.py` (worker application, amount depends mostly on how many models can your computers run at once)
+  with environment variables: `WORKER_ID=...;FASTAPI_URL=http://127.0.0.1:8000`. It's imperative to set different ID numbers for each worker application
