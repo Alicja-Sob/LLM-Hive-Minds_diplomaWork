@@ -78,7 +78,7 @@ async def worker_loop():
 
                     try:
                         shared_state = SharedState(
-                            expected_workers=sv.CALCULATION_RUNS,run_id=run_id,server_url=sv.FASTAPI_URL)
+                            expected_workers=sv.NUM_WORKERS,run_id=run_id,server_url=sv.FASTAPI_URL)
 
                         await shared_state.report_failure(worker_id=WORKER_ID,error=error_traceback)
 

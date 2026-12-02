@@ -2,7 +2,8 @@
 # collected in one global place to make running experiments easier
 import os
 
-MODEL = "qwen3:8b"
+MODEL = "qwen3:4b"
+#MODEL = "qwen3:8b"
 
 DATASET = "MMLU_history"
 QUESTION_DIRECTORY = "OtherCategories"
@@ -10,5 +11,10 @@ QUESTION_DIRECTORY = "OtherCategories"
 COMPUTER = "AS_personal" # to divide the results based on who is running the program without making the file names even longer
 
 CALCULATION_RUNS = 3
+NUM_WORKERS = 2
 
 FASTAPI_URL = os.getenv("FASTAPI_URL", "http://localhost:8000").rstrip("/")
+
+OLLAMA_NUM_PARALLEL = "1"
+OLLAMA_MAX_LOADED_MODELS = "1"
+OLLAMA_MAX_QUEUE = "64"
