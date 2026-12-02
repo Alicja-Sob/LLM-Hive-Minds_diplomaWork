@@ -56,6 +56,7 @@ class Agent():
         package = {
             "model": self.model,
             "messages": self.history,
+            "think": False, # FOR TESTING PURPOSES TO SEE WHY QWEN3:4B KEEPS TIMING OUT MAIN
             "options": {
                 "temperature": temperature,
                 "num_predict": max_tokens,
@@ -78,6 +79,8 @@ class Agent():
 
         try:
             async with aiohttp.ClientSession(timeout=timeout) as session:
+                print("[Ollama] Payload:", package)
+                print("[Ollama] Sending request...")
                 async with session.post(OLLAMA_CHAT_URL, json=package) as response:
                     response.raise_for_status()
                     data = await response.json()
@@ -91,27 +94,3 @@ class Agent():
             elapsed = time.perf_counter() - start
             print(f"[Ollama] Request failed after {elapsed:.2f}s: {type(e).__name__}: {e}")
             raise
-
-"""
-    async def ollama_chat(self, temperature: float = 0.7, max_tokens: int = 2000):
-        package = {
-            "model": self.model,
-            "messages": self.history,
-            "options": {
-                "temperature": temperature,
-                "num_predict": max_tokens,
-                "no_cache": True,
-            },
-            "stream": False,
-            "format": "json"
-        }
-
-        timeout = aiohttp.ClientTimeout(total=OLLAMA_TIMEOUT,connect=30,sock_connect=30,sock_read=OLLAMA_TIMEOUT)
-
-        async with aiohttp.ClientSession(timeout=timeout) as session:
-            async with session.post(OLLAMA_CHAT_URL, json=package) as response:
-                response.raise_for_status()
-                data = await response.json()
-                return data["message"]["content"]
-
-"""

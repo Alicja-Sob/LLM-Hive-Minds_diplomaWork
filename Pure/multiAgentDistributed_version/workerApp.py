@@ -1,4 +1,3 @@
-
 import asyncio
 import aiohttp
 import os
@@ -15,6 +14,23 @@ import Pure.shared.sharedVariables as sv
 
 
 WORKER_ID = int(os.getenv("WORKER_ID", "0"))
+
+
+async def worker_heartbeat():
+    timeout = aiohttp.ClientTimeout(total=10)
+
+    async with aiohttp.ClientSession(timeout=timeout) as session:
+        while True:
+            try:
+                url = f"{sv.FASTAPI_URL}/workers/{WORKER_ID}/heartbeat"
+
+                async with session.post(url) as response:
+                    response.raise_for_status()
+
+            except Exception as e:
+                print(f"[Worker {WORKER_ID}] Heartbeat error: {e}")
+
+            await asyncio.sleep(15)
 
 
 async def worker_loop():
@@ -36,10 +52,27 @@ async def worker_loop():
     print(f"Starting distributed worker {WORKER_ID}")
     print(f"[Worker {WORKER_ID}] Metrics will be saved to: {metrics_file}")
 
+    heartbeat_task = None
+
     try:
         connector = aiohttp.TCPConnector(force_close=True)
 
         async with aiohttp.ClientSession(timeout=timeout,connector=connector) as session:
+
+            while True:
+                try:
+                    url = f"{sv.FASTAPI_URL}/workers/{WORKER_ID}/register"
+
+                    async with session.post(url) as response:
+                        response.raise_for_status()
+
+                    break
+
+                except Exception as e:
+                    print(f"[Worker {WORKER_ID}] Registration error: {e}")
+                    await asyncio.sleep(3)
+
+            heartbeat_task = asyncio.create_task(worker_heartbeat())
 
             while True:
                 url = f"{sv.FASTAPI_URL}/workers/{WORKER_ID}/next-task"
@@ -77,8 +110,7 @@ async def worker_loop():
                     print(f"{'=' * 60}")
 
                     try:
-                        shared_state = SharedState(
-                            expected_workers=sv.NUM_WORKERS,run_id=run_id,server_url=sv.FASTAPI_URL)
+                        shared_state = SharedState(run_id=run_id,server_url=sv.FASTAPI_URL)
 
                         await shared_state.report_failure(worker_id=WORKER_ID,error=error_traceback)
 
@@ -86,6 +118,13 @@ async def worker_loop():
                         print(f"[Worker {WORKER_ID}] Could not report failure: {report_error}")
 
     finally:
+        if heartbeat_task:
+            heartbeat_task.cancel()
+            try:
+                await heartbeat_task
+            except asyncio.CancelledError:
+                pass
+
         stop_metrics_event.set()
         await logger_task
 

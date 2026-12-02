@@ -25,7 +25,8 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
 
             try:
                 data = json.loads(response)
-                my_answer = data.get("final_answer", "#error")
+                #my_answer = data.get("final_answer", "#error")
+                my_answer = str(data.get("final_answer", "#error"))
                 my_thought = data.get("thought", "")
             except json.decoder.JSONDecodeError:
                 my_answer = "#invalid_format"
@@ -84,7 +85,6 @@ async def handle_research(agent: Agent, user_input, temperature: float, max_toke
 
 async def run_distributed_worker(worker_id: int, run_id: str, question: str, research: str, server_url: str):
     shared_state = SharedState(
-        expected_workers=sv.CALCULATION_RUNS,
         run_id=run_id,
         server_url=server_url
     )

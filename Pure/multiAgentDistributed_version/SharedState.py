@@ -1,12 +1,11 @@
-import aiohttp
 
+import aiohttp
 import Pure.shared.sharedVariables as sv
 
 
 class SharedState:
 
-    def __init__(self, expected_workers: int, run_id: str, server_url: str = None):
-        self.expected_workers = expected_workers
+    def __init__(self, run_id: str, server_url: str = None):
         self.run_id = run_id
         self.server_url = (server_url or sv.FASTAPI_URL).rstrip("/")
         self.timeout = aiohttp.ClientTimeout(total=660)
@@ -27,7 +26,11 @@ class SharedState:
         async with aiohttp.ClientSession(timeout=self.timeout) as session:
             async with session.post(url, json=payload) as response:
 
-                response.raise_for_status()
+                # response.raise_for_status()
+                if response.status >= 400:  # DIAGNOSTIC
+                    error_body = await response.text()
+                    print(f"[SharedState] HTTP {response.status}: {error_body}")
+                    response.raise_for_status()
                 data = await response.json()
 
                 return {

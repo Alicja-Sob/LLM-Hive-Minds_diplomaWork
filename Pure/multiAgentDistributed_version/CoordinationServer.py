@@ -78,6 +78,8 @@ app = FastAPI(lifespan=lifespan)
 experiments = {}
 worker_queues = {}
 synchronization_conditions = {}
+connected_workers = {}
+worker_last_seen = {}
 
 
 class ExperimentRequest(BaseModel):
@@ -85,6 +87,7 @@ class ExperimentRequest(BaseModel):
     question: str
     research: str
     expected_workers: int
+    worker_ids: list[int]
 
 
 class PublishRequest(BaseModel):
@@ -103,6 +106,38 @@ class WorkerFailureRequest(BaseModel):
     error: str
 
 
+@app.post("/workers/{worker_id}/register")
+async def register_worker(worker_id: int):
+    connected_workers[worker_id] = True
+    worker_last_seen[worker_id] = asyncio.get_running_loop().time()
+    worker_queues.setdefault(worker_id, asyncio.Queue())
+
+    return {"status": "registered", "worker_id": worker_id}
+
+
+@app.post("/workers/{worker_id}/heartbeat")
+async def worker_heartbeat(worker_id: int):
+    if worker_id not in connected_workers:
+        raise HTTPException(404, "Worker is not registered")
+
+    worker_last_seen[worker_id] = asyncio.get_running_loop().time()
+
+    return {"status": "heartbeat_received"}
+
+
+@app.get("/workers")
+async def get_connected_workers():
+    current_time = asyncio.get_running_loop().time()
+
+    active_workers = [
+        worker_id
+        for worker_id, last_seen in worker_last_seen.items()
+        if current_time - last_seen <= 45
+    ]
+
+    return {"workers": sorted(active_workers)}
+
+
 @app.post("/experiments/{run_id}/failures")
 async def report_worker_failure(run_id: str, request: WorkerFailureRequest):
     if run_id not in experiments:
@@ -110,7 +145,7 @@ async def report_worker_failure(run_id: str, request: WorkerFailureRequest):
 
     experiment = experiments[run_id]
 
-    if not 0 <= request.worker_id < experiment["expected_workers"]:
+    if request.worker_id not in experiment["worker_ids"]:
         raise HTTPException(400, "Invalid worker ID")
 
     condition = synchronization_conditions[run_id]
@@ -132,13 +167,24 @@ async def create_experiment(request: ExperimentRequest):
     if run_id in experiments:
         raise HTTPException(409, "Experiment already exists")
 
-    if request.expected_workers < 1:
-        raise HTTPException(400, "Invalid worker count")
+    if len(request.worker_ids) < 2:
+        raise HTTPException(400, "At least 2 workers are required")
+
+    if len(set(request.worker_ids)) != len(request.worker_ids):
+        raise HTTPException(400, "Duplicate worker IDs")
+
+    if request.expected_workers != len(request.worker_ids):
+        raise HTTPException(400, "Worker count does not match worker IDs")
+
+    for worker_id in request.worker_ids:
+        if worker_id not in connected_workers:
+            raise HTTPException(400, f"Worker {worker_id} is not registered")
 
     experiments[run_id] = {
         "question": request.question,
         "research": request.research,
         "expected_workers": request.expected_workers,
+        "worker_ids": request.worker_ids,
         "boards": defaultdict(dict),
         "results": {},
         "failures": {}
@@ -146,7 +192,7 @@ async def create_experiment(request: ExperimentRequest):
 
     synchronization_conditions[run_id] = asyncio.Condition()
 
-    for worker_id in range(request.expected_workers):
+    for worker_id in request.worker_ids:
         queue = worker_queues.setdefault(worker_id,asyncio.Queue())
 
         await queue.put({
@@ -157,12 +203,18 @@ async def create_experiment(request: ExperimentRequest):
 
     return {
         "status": "created",
-        "run_id": run_id
+        "run_id": run_id,
+        "expected_workers": request.expected_workers,
+        "worker_ids": request.worker_ids
     }
 
 
 @app.get("/workers/{worker_id}/next-task")
 async def get_next_task(worker_id: int):
+    if worker_id not in connected_workers:
+        raise HTTPException(404, "Worker is not registered")
+
+    worker_last_seen[worker_id] = asyncio.get_running_loop().time()
     queue = worker_queues.setdefault(worker_id,asyncio.Queue())
 
     try:
@@ -180,7 +232,7 @@ async def publish_answer(run_id: str,round_num: int,request: PublishRequest):
 
     experiment = experiments[run_id]
 
-    if not 0 <= request.worker_id < experiment["expected_workers"]:
+    if request.worker_id not in experiment["worker_ids"]:
         raise HTTPException(400, "Invalid worker ID")
 
     condition = synchronization_conditions[run_id]
@@ -203,13 +255,14 @@ async def publish_answer(run_id: str,round_num: int,request: PublishRequest):
         }
 
         condition.notify_all()
-
-        await condition.wait_for(
-            lambda: len(
-                set(board.keys())
-                | set(experiment["failures"].keys())
-                | set(experiment["results"].keys())
-            ) >= experiment["expected_workers"],
+        await asyncio.wait_for(
+            condition.wait_for(
+                lambda: len(
+                    set(board.keys())
+                    | set(experiment["failures"].keys())
+                    | set(experiment["results"].keys())
+                ) >= experiment["expected_workers"]
+            ),
             timeout=600
         )
 
@@ -237,7 +290,7 @@ async def submit_final_result(run_id: str,request: FinalResultRequest):
 
     experiment = experiments[run_id]
 
-    if not 0 <= request.worker_id < experiment["expected_workers"]:
+    if request.worker_id not in experiment["worker_ids"]:
         raise HTTPException(400, "Invalid worker ID")
 
     condition = synchronization_conditions[run_id]
@@ -280,7 +333,8 @@ async def get_experiment(run_id: str):
     return {
         "question": experiment["question"],
         "research": experiment["research"],
-        "expected_workers": experiment["expected_workers"]
+        "expected_workers": experiment["expected_workers"],
+        "worker_ids": experiment["worker_ids"]
     }
 
 

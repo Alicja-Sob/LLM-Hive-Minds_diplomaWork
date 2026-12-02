@@ -25,7 +25,30 @@ async def handle_distributed_calculations(question,research,max_wait_seconds=180
 
     try:
 
-        # CREATE EXPERIMENT
+        start_time = asyncio.get_running_loop().time()
+        worker_ids = []
+
+        while True:
+            async with aiohttp.ClientSession(timeout=timeout) as session:
+                async with session.get(f"{sv.FASTAPI_URL}/workers") as response:
+                    response.raise_for_status()
+                    data = await response.json()
+
+            worker_ids = sorted(set(data["workers"]))
+
+            if len(worker_ids) >= 2:
+                break
+
+            elapsed = asyncio.get_running_loop().time() - start_time
+
+            if elapsed > max_wait_seconds:
+                raise TimeoutError("At least 2 workers must connect before an experiment can start")
+
+            print(f"Waiting for workers: {len(worker_ids)} connected, {2 - len(worker_ids)} more required")
+            await asyncio.sleep(2)
+
+        expected_workers = len(worker_ids)
+
         async with aiohttp.ClientSession(timeout=timeout) as session:
             async with session.post(
                 f"{sv.FASTAPI_URL}/experiments",
@@ -33,12 +56,13 @@ async def handle_distributed_calculations(question,research,max_wait_seconds=180
                     "run_id": run_id,
                     "question": question,
                     "research": research,
-                    "expected_workers": sv.CALCULATION_RUNS
+                    "expected_workers": expected_workers,
+                    "worker_ids": worker_ids
                 }
             ) as response:
                 response.raise_for_status()
 
-        print(f"Created distributed experiment: {run_id}")
+        print(f"Created distributed experiment: {run_id} with workers {worker_ids}")
 
         start_time = asyncio.get_running_loop().time()
 
@@ -61,9 +85,9 @@ async def handle_distributed_calculations(question,research,max_wait_seconds=180
             if completed_workers >= expected_workers:
 
                 final_results = [
-                    results[str(i)]
-                    for i in range(expected_workers)
-                    if str(i) in results
+                    results[str(worker_id)]
+                    for worker_id in worker_ids
+                    if str(worker_id) in results
                 ]
 
                 if not final_results:
@@ -225,12 +249,11 @@ if __name__ == "__main__":
     asyncio.run(process_question_bank( str(input_bank),str(output_results),str(output_metrics)))
 
 
-# TODO: !!!! CHECK IF RUNNNIG ONLY TWO WORKERS GETS RID OF THE TIMEOUT ISSUES !!!!
+# *TODO: !!!! CHECK IF RUNNNIG ONLY TWO WORKERS GETS RID OF THE TIMEOUT ISSUES !!!!
 
-# TODO: TRY RUNNING IT WITH QWEN3:4B !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!11
+# *TODO: TRY RUNNING IT WITH QWEN3:4B !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!11*
+
+# TODO: FIND A MODEL BETWEEN 1.7B AND 4B?
 
 
-#TODO: MAKE SURE THIS ACTUALLY WORK AND DOESNT JUST THROW ERORRS
-# TODO: MAKE SURE IT GOES THROUGH QUESTIONS PROPERLY
-
-# TODO: CHANGE THE (REMAINING... TO BE ACCURATE TO NUMBER OF WORKERS (MIN 2 BUT CAN BE MORE))
+#*TODO: MAKE SURE THIS ACTUALLY WORK AND DOESNT JUST THROW ERORRS*
