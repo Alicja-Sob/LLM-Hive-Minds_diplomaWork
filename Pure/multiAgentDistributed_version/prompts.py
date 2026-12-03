@@ -55,7 +55,7 @@ FINAL_ANSWER RULES:
 FORMAT:
 {
     "thought": "Your step-by-step reasoning here...",
-    "final_answer": result
+    "final_answer": "result"
 }
 """
 
@@ -89,7 +89,7 @@ FINAL_ANSWER RULES:
 FORMAT:
 {
     "thought": "Your step-by-step reasoning here...",
-    "final_answer": result
+    "final_answer": "result"
 }
 """
 
@@ -123,7 +123,7 @@ FINAL_ANSWER RULES:
 FORMAT:
 {
     "thought": "Your step-by-step reasoning here...",
-    "final_answer": result
+    "final_answer": "result"
 }
 """
 

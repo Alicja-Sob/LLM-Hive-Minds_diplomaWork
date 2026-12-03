@@ -242,20 +242,15 @@ if __name__ == "__main__":
 
     input_bank = (BASE_DIR.parent / "questions"  / sv.QUESTION_DIRECTORY  / f"{sv.DATASET}_abridged.json" )
 
-    output_results = ( BASE_DIR / "Results" / sv.COMPUTER / f"{sv.DATASET}_results.json")
-    output_metrics = ( BASE_DIR / "Results"  / sv.COMPUTER / sv.DATASET / f"{sv.DATASET}_main_metrics.json")
+    output_results = ( BASE_DIR / "Results" / sv.MODEL_NAME_ONLY / sv.COMPUTER / sv.DATASET / f"{sv.DATASET}_results.json")
+    output_metrics = ( BASE_DIR / "Results"  / sv.MODEL_NAME_ONLY / sv.COMPUTER / sv.DATASET / f"{sv.DATASET}_main_metrics.json")
 
     asyncio.run(process_question_bank( str(input_bank),str(output_results),str(output_metrics)))
 
-
-# TODO: CHANGE FOLDER STRUCTURE TO BE RESULTS->MODEL->COMPUTER->.....
-
-# TODO: !!! MAKE SURE WORKER USE WORKER PROMPTS AND MAIN USES REASEARCH PROMPT
-
-# TODO: MAIN CANNOT FAIL ON INVALID FORMAT!!!!!!!!!!!!!!!!!!!!!!!!!!1
+# TODO: MAIN CANNOT FAIL ON INVALID FORMAT!!!!!!!!!!!! (idk if that was the issue but also.... it's hard to recreate to check)
 
 # todo: figure out what this "Process finished with exit code -1073741819 (0xC0000005)" actually is and how to fix it
 
-# todo: make it so that when a worker completely crashed main doesnt wait for it
+# todo: make it so that when a worker completely crashed main doesnt wait for it but also crashes (to not waste time running a bad experiment)
 
-#*TODO: MAKE SURE RESULTS ARE SAVED PROPERLY FOR ALL QUESTION IN A LOT
+# TODO: MAKE SURE MAIN HANDLES WORKER FAILURES CORRECTLY COUSE IT SEEMS TO NOT LOG THE FAILED ONES (IDK IF IT ACTUALLY HANDLES THEM REGARDLESS THO)

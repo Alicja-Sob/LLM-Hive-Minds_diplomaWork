@@ -14,7 +14,7 @@ import Pure.shared.sharedVariables as sv
 
 server_metrics_data = []
 
-METRICS_DIR = Path(__file__).resolve().parent / "Results" / sv.COMPUTER / sv.DATASET
+METRICS_DIR = Path(__file__).resolve().parent / "Results" / sv.MODEL_NAME_ONLY / sv.COMPUTER / sv.DATASET
 METRICS_DIR.mkdir(parents=True, exist_ok=True)
 
 SERVER_METRICS_FILE = METRICS_DIR / f"{sv.DATASET}_coordination_server_metrics.json"

@@ -9,7 +9,6 @@ from prompts import *
 
 
 MAX_LOOPS = 3
-CONSOLE_LOGS = True
 
 
 async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, shared_state: SharedState,
@@ -21,7 +20,7 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
         if not have_final_answer:
             agent.append_user_message(current_prompt)
             response = await agent.ollama_chat(temperature=0.1, max_tokens=max_tokens)
-            if CONSOLE_LOGS:
+            if sv.CONSOLE_LOGS:
                 print(f"\n{'=' * 60}")
                 print(f"[Worker {worker_id}] RAW OLLAMA RESPONSE - ROUND {round_num}")
                 print(response)
@@ -37,7 +36,7 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
                 my_answer = "#invalid_format"
                 my_thought = "Agent failed to produce valid JSON"
 
-            if CONSOLE_LOGS:
+            if sv.CONSOLE_LOGS:
                 print(f"[Worker {worker_id}] PARSED OUTPUT - ROUND {round_num}")
                 print(f"Answer: {my_answer!r} (type: {type(my_answer).__name__})")
                 print(f"Thought: {my_thought}")
@@ -54,7 +53,7 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
         required_majority = (active_workers // 2) + 1
 
         if majority_votes >= required_majority and my_answer == majority_answer and not have_final_answer:
-            if CONSOLE_LOGS:
+            if sv.CONSOLE_LOGS:
                 print(f"[Worker {worker_id}] I agree with majority ({my_answer}). End of work.")
             have_final_answer = True
 
@@ -62,7 +61,7 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
             return my_answer
 
         if round_num < MAX_LOOPS - 1 and not have_final_answer:
-            if CONSOLE_LOGS:
+            if sv.CONSOLE_LOGS:
                 print(f"[Worker {worker_id}] {my_answer}, Majority: {majority_answer}. Recalculating answer.")
 
             other_thoughts = []
@@ -100,7 +99,7 @@ async def run_distributed_worker(worker_id: int, run_id: str, question: str, res
     agent = Agent(model=sv.MODEL, role=role)
     start_input = f"QUESTION: {question}\n\nRESEARCH: {research}"
 
-    if CONSOLE_LOGS:
+    if sv.CONSOLE_LOGS:
         print(f"\n[Worker {worker_id}] INPUT")
         print(f"Question: {question}")
         print(f"Research: {research}")
@@ -115,13 +114,13 @@ async def run_distributed_worker(worker_id: int, run_id: str, question: str, res
         max_tokens=2000
     )
 
-    if CONSOLE_LOGS:
+    if sv.CONSOLE_LOGS:
         print(f"\n[Worker {worker_id}] FINAL RESULT SUBMISSION")
         print(f"Final answer: {final_answer!r}")
 
     await shared_state.submit_final_result(worker_id, final_answer)
 
-    if CONSOLE_LOGS:
+    if sv.CONSOLE_LOGS:
         print(f"[Worker {worker_id}] Submitted final answer: {final_answer}")
 
     return final_answer

@@ -42,7 +42,7 @@ async def worker_loop():
 
     stop_metrics_event = asyncio.Event()
 
-    metrics_dir = Path(__file__).resolve().parent / "Results" / sv.COMPUTER / sv.DATASET
+    metrics_dir = Path(__file__).resolve().parent / "Results" / sv.MODEL_NAME_ONLY / sv.COMPUTER / sv.DATASET
     metrics_dir.mkdir(parents=True, exist_ok=True)
     metrics_file = metrics_dir / f"{sv.DATASET}_worker{WORKER_ID}_metrics.json"
 
