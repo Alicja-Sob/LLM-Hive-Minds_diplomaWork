@@ -1,3 +1,4 @@
+import json
 
 import aiohttp
 import Pure.shared.sharedVariables as sv
@@ -24,6 +25,9 @@ class SharedState:
         }
 
         async with aiohttp.ClientSession(timeout=self.timeout) as session:
+            print(f"\n[SharedState] SENDING TO FASTAPI")
+            print(f"URL: {url}")
+            print(f"Payload: {json.dumps(payload, indent=2)}")
             async with session.post(url, json=payload) as response:
 
                 # response.raise_for_status()

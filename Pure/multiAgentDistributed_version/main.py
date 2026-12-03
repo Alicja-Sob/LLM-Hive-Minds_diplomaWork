@@ -8,7 +8,6 @@ import aiohttp
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
-
 import Pure.shared.sharedVariables as sv
 
 from Pure.multiAgent_version.Agent_with_history import Agent,check_ollama_model, quit_ollama
@@ -249,11 +248,14 @@ if __name__ == "__main__":
     asyncio.run(process_question_bank( str(input_bank),str(output_results),str(output_metrics)))
 
 
-# *TODO: !!!! CHECK IF RUNNNIG ONLY TWO WORKERS GETS RID OF THE TIMEOUT ISSUES !!!!
+# TODO: CHANGE FOLDER STRUCTURE TO BE RESULTS->MODEL->COMPUTER->.....
 
-# *TODO: TRY RUNNING IT WITH QWEN3:4B !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!11*
+# TODO: !!! MAKE SURE WORKER USE WORKER PROMPTS AND MAIN USES REASEARCH PROMPT
 
-# TODO: FIND A MODEL BETWEEN 1.7B AND 4B?
+# TODO: MAIN CANNOT FAIL ON INVALID FORMAT!!!!!!!!!!!!!!!!!!!!!!!!!!1
 
+# todo: figure out what this "Process finished with exit code -1073741819 (0xC0000005)" actually is and how to fix it
 
-#*TODO: MAKE SURE THIS ACTUALLY WORK AND DOESNT JUST THROW ERORRS*
+# todo: make it so that when a worker completely crashed main doesnt wait for it
+
+#*TODO: MAKE SURE RESULTS ARE SAVED PROPERLY FOR ALL QUESTION IN A LOT

@@ -35,15 +35,17 @@ METHOD & TEAMWORK:
 - If you receive feedback about a rejected answer, you MUST objectively re-evaluate your steps. Do not stubbornly repeat the answer if you spot a flaw.
 
 OUTPUT (STRICT):
-- Show your step-by-step work in the "thought" field. The final sentence MUST explicitly perform the final arithmetic evaluation to reduce the answer to a single number or fully simplified fraction.
+- Show your step-by-step work in the "thought" field. 
+- If the question pertains mathematics, the final sentence MUST explicitly perform the final arithmetic evaluation to reduce the answer to a single number or fully simplified fraction.
 - Provide the final exact result in the "final_answer" field.
 - Output RAW JSON only. DO NOT use markdown formatting, DO NOT wrap in ```json, and DO NOT add any conversational text.
 
 FINAL_ANSWER RULES:
 - Provide ONE final result only.
+- For multiple-choice questions, the final_answer MUST include the selected option's LETTER (A, B, C, ...)
 - ALWAYS include the appropriate unit when the question asks for a quantity with a unit.
 - NEVER return an incomplete answer.
-- Simplify the result to its absolute simplest single value.
+- Simplify the result to its simplest value.
 - Prefer EXACT form when possible.
 - Do NOT round unless explicitly requested.
 - Provide fractions in x/y style.
@@ -68,14 +70,16 @@ METHOD & TEAMWORK:
 3) If you receive feedback about a rejected answer, you MUST objectively re-evaluate your steps. Do not stubbornly repeat the answer if you spot a flaw.
 
 OUTPUT (STRICT):
-- Show your step-by-step work in the "thought" field. The final sentence MUST explicitly perform the final arithmetic evaluation to reduce the answer to a single number or fully simplified fraction.
+- Show your step-by-step work in the "thought" field. 
+- If the question pertains mathematics, the final sentence MUST explicitly perform the final arithmetic evaluation to reduce the answer to a single number or fully simplified fraction.
 - Output RAW JSON only. DO NOT use markdown formatting, DO NOT wrap in ```json, and DO NOT add any conversational text.
 
 FINAL_ANSWER RULES:
 - Provide ONE final result only.
+- For multiple-choice questions, the final_answer MUST include the selected option's LETTER (A, B, C, ...)
 - ALWAYS include the appropriate unit when the question asks for a quantity with a unit.
 - NEVER return an incomplete answer.
-- Simplify the result to its absolute simplest single value.
+- Simplify the result to its simplest value.
 - Prefer EXACT form when possible.
 - Do NOT round unless explicitly requested.
 - Provide fractions in x/y style.
@@ -100,14 +104,16 @@ METHOD & TEAMWORK:
 3) If you receive feedback about a rejected answer, you MUST objectively re-evaluate your steps. Do not stubbornly repeat the answer if you spot a flaw.
 
 OUTPUT (STRICT):
-- Show your step-by-step work in the "thought" field. The final sentence MUST explicitly perform the final arithmetic evaluation to reduce the answer to a single number or fully simplified fraction.
+- Show your step-by-step work in the "thought" field.
+- If the question pertains mathematics, the final sentence MUST explicitly perform the final arithmetic evaluation to reduce the answer to a single number or fully simplified fraction.
 - Output RAW JSON only. DO NOT use markdown formatting, DO NOT wrap in ```json, and DO NOT add any conversational text.
 
 FINAL_ANSWER RULES:
 - Provide ONE final result only.
+- For multiple-choice questions, the final_answer MUST include the selected option's LETTER (A, B, C, ...)
 - ALWAYS include the appropriate unit when the question asks for a quantity with a unit.
 - NEVER return an incomplete answer.
-- Simplify the result to its absolute simplest single value.
+- Simplify the result to its simplest value.
 - Prefer EXACT form when possible.
 - Do NOT round unless explicitly requested.
 - Provide fractions in x/y style.
