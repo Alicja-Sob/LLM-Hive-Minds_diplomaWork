@@ -1,8 +1,9 @@
 import json
 import asyncio
+import traceback
 from datetime import datetime
 
-from Pure.multiAgent_version.Agent import Agent, check_ollama_model, quit_ollama
+from Pure.singleAgent_version.Agent import Agent, check_ollama_model, quit_ollama
 from Pure.questions.question_bank import get_chosen_question
 from prompt import *
 
@@ -14,10 +15,8 @@ import Pure.shared.sharedVariables as sv
 
 EVALUATION_RUNS=2
 
-# qwen2, qwen3, phi-mini, llama3.1 - tested out, but qwen chosen
-AGENT_MODEL = "qwen3:8b"
+AGENT_MODEL = sv.MODEL
 
-CONSOLE_LOGS = True
 QUESTION_BANK = True
 
 async def run_agent(agent: Agent, input: str, temperature: float = None, max_tokens: int = None):
@@ -35,20 +34,20 @@ async def run_agent(agent: Agent, input: str, temperature: float = None, max_tok
 
 
 async def run_worker(role: str, input: str, model: str, max_tokens: int):
-    if CONSOLE_LOGS:
+    if sv.CONSOLE_LOGS:
         start = datetime.now()
         print(f"[START] {role[9:27]}... at {start.strftime('%H:%M:%S')} for model: {model}")
 
     agent = Agent(model=model, role=role)
     result = await run_agent(agent=agent, input=input, temperature=0.05, max_tokens=max_tokens)
 
-    if CONSOLE_LOGS:
+    if sv.CONSOLE_LOGS:
         end = datetime.now()
         print(f"[END] {role[9:27]}... at {start.strftime('%H:%M:%S')} (duration {(end - start).total_seconds():.2f}s)")
 
     try:
         data = json.loads(result)
-        if CONSOLE_LOGS:
+        if sv.CONSOLE_LOGS:
             print(f"Worker thought:\n{data.get('thought')}\n")
         return data.get("final_answer")
     except json.decoder.JSONDecodeError:
@@ -64,7 +63,7 @@ async def handle_worker(start_input: str, max_tokens: int):
 
     results = await asyncio.gather(*tasks)
 
-    if CONSOLE_LOGS:
+    if sv.CONSOLE_LOGS:
         for idx, result in enumerate(results):
             print(f"single calculation ({idx + 1}): {result}")
 
@@ -76,7 +75,7 @@ async def handle_calculations(user_input: str, max_tokens: int):
     start_input = f"""
     QUESTION: {user_input}
     """
-    if CONSOLE_LOGS:
+    if sv.CONSOLE_LOGS:
         print("START CALCULATIONS")
 
     possible_result = await handle_worker(start_input=start_input, max_tokens=max_tokens)
@@ -101,7 +100,7 @@ async def main():
 
     finally:
         quit_ollama(AGENT_MODEL)
-        if CONSOLE_LOGS:
+        if sv.CONSOLE_LOGS:
             print("\nClosed model")
 
 
@@ -173,13 +172,21 @@ async def process_question_bank(input_file: str,output_file: str,metrics_file: s
                 print(f"Correct: {is_correct}")
 
             except Exception as e:
+                error_details = {  # just trying to put 'e' in results json usually results in only empty string
+                    "exception_type": type(e).__name__,
+                    "message": str(e) or repr(e),
+                    "traceback": traceback.format_exc()
+                }
 
                 print(f"Error solving question: {e}")
+
+                if sv.CONSOLE_LOGS:
+                    traceback.print_exc()
 
                 results_data.append({
                     "id": idx + 1,
                     "question": question_text,
-                    "error": str(e),
+                    "error": error_details,
                     "timestamp": datetime.now().isoformat()
                 })
 
@@ -202,9 +209,9 @@ if __name__ == "__main__":
 
     input_bank = BASE_DIR.parent / "questions" / sv.QUESTION_DIRECTORY / f"{sv.DATASET}_abridged.json"
 
-    output_results = BASE_DIR / "Results" / sv.COMPUTER / f"{sv.DATASET}_results_multiagent.json"
-    output_metrics = BASE_DIR / "Results" / sv.COMPUTER / f"{sv.DATASET}_metrics_multiagent.json"
+    output_results = BASE_DIR / "Results" /sv.MODEL_NAME_ONLY /  sv.COMPUTER / sv.DATASET / f"{sv.DATASET}_results.json"
+    output_metrics = BASE_DIR / "Results" /sv.MODEL_NAME_ONLY /  sv.COMPUTER / sv.DATASET / f"{sv.DATASET}_metrics.json"
 
     asyncio.run(process_question_bank(str(input_bank),str(output_results),str(output_metrics)))
 
-# TODO: MAKE A COMPLETELY DISTRIUBTED (SO THAT EACH AGENT CAN WORK ON SEPERATE COMPUTER) VERSION!!!!!
+# TODO: FIGURE OUT WHY METRICS ARE NOT GETTING CORRECTLY FOR  GPU????

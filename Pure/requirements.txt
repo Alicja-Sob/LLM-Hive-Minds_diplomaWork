@@ -4,3 +4,6 @@ json
 aiohttp
 psutil
 nvidia-mi-py
+fastapi
+pydantic
+uvicorn
