@@ -3,7 +3,10 @@ import pynvml
 from adlx import ADLX
 import os
 import asyncio
+import time
 from datetime import datetime
+
+tracked_processes = {}
 
 def get_system_metrics():
     metrics = {}
@@ -30,7 +33,33 @@ def get_system_metrics():
     pids = {p.pid for p in processes if p.is_running()}
 
     # summing metrics across processes (for the distributed version)
-    metrics["cpu_percent"] = sum(p.cpu_percent(interval=None) for p in processes if p.is_running())
+    current_time = time.perf_counter()
+    current_processes = {}
+    cpu_percent = 0.0
+
+    for p in processes:
+        try:
+            if p.is_running():
+                create_time = p.create_time()
+                cpu_times = p.cpu_times()
+                cpu_time = cpu_times.user + cpu_times.system
+
+                previous = tracked_processes.get(p.pid)
+
+                if previous is not None and previous[0] == create_time:
+                    elapsed_time = current_time - previous[2]
+                    if elapsed_time > 0:
+                        cpu_percent += max(0, cpu_time - previous[1]) / elapsed_time * 100
+
+                current_processes[p.pid] = (create_time, cpu_time, current_time)
+
+        except (psutil.NoSuchProcess, psutil.AccessDenied):
+            pass
+
+    tracked_processes.clear()
+    tracked_processes.update(current_processes)
+
+    metrics["cpu_percent"] = cpu_percent
     metrics["ram_used_mb"] = sum(p.memory_info().rss for p in processes if p.is_running()) / (1024*1024)
 
     # default variables
@@ -134,3 +163,13 @@ async def metrics_logger(interval: float, metrics_list: list, stop_event: asynci
     while not stop_event.is_set():
         metrics_list.append(get_system_metrics())
         await asyncio.sleep(interval)
+
+
+# cpu_percent: combined CPU usage of the Python app and Ollama processes, in logical-core percentage units.
+# ram_used_mb: combined resident memory (RSS) of those processes, in MB.
+# gpu_vram_used_mb: total GPU memory reported by the GPU monitoring API, in MB.
+# gpu_app_vram_used_mb: GPU memory attributed to tracked experiment processes, in MB.
+# gpu_util_percent: average utilization across detected GPUs, in percent.
+# gpu_util_percent_by_device: utilization percentage for each detected GPU.
+# gpu_version: detected GPU vendors.
+# timestamp: time the measurement was collected.

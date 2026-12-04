@@ -29,3 +29,9 @@ The below applications must be run in the specific order:
   with environment variables `FASTAPI_URL=http://127.0.0.1:8000`
 3. `workerApp.py` (worker application, amount depends mostly on how many models can your computers run at once)
   with environment variables: `WORKER_ID=...;FASTAPI_URL=http://127.0.0.1:8000`. It's imperative to set different ID numbers for each worker application
+
+#### Running it on separate computers
+
+1. Change `FASTAPI_URL` to the IP address of the computer running `CoordinationServer.py` (ex. `FASTAPI_URL = "http://192.168.1.100:8000"`)
+   (this change must be applied to all running application no matter the pc)
+2. Run the rest of the applications in the order specified above

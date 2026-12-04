@@ -56,7 +56,7 @@ class Agent():
         package = {
             "model": self.model,
             "messages": self.history,
-            "think": False, # FOR TESTING PURPOSES TO SEE WHY QWEN3:4B KEEPS TIMING OUT MAIN
+            #"think": False, # FOR TESTING PURPOSES TO SEE WHY QWEN3:4B KEEPS TIMING OUT MAIN
             "options": {
                 "temperature": temperature,
                 "num_predict": max_tokens,

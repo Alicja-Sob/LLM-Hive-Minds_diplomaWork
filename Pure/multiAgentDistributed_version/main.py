@@ -2,7 +2,6 @@ import json
 import asyncio
 import traceback
 import uuid
-import os
 import aiohttp
 
 from collections import Counter
@@ -99,7 +98,7 @@ async def handle_distributed_calculations(question,research,max_wait_seconds=180
             if elapsed > max_wait_seconds:
                 raise TimeoutError(f"Workers did not finish experiment {run_id}")
 
-            print(
+            print( # TODO: FIX THIS MOST LIKELY!!
                 f"Waiting for workers: "
                 f"{len(results)} successful, "
                 f"{failed_workers} failed, "
@@ -247,10 +246,8 @@ if __name__ == "__main__":
 
     asyncio.run(process_question_bank( str(input_bank),str(output_results),str(output_metrics)))
 
+
 # TODO: MAIN CANNOT FAIL ON INVALID FORMAT!!!!!!!!!!!! (idk if that was the issue but also.... it's hard to recreate to check)
 
-# todo: figure out what this "Process finished with exit code -1073741819 (0xC0000005)" actually is and how to fix it
-
-# todo: make it so that when a worker completely crashed main doesnt wait for it but also crashes (to not waste time running a bad experiment)
-
-# TODO: MAKE SURE MAIN HANDLES WORKER FAILURES CORRECTLY COUSE IT SEEMS TO NOT LOG THE FAILED ONES (IDK IF IT ACTUALLY HANDLES THEM REGARDLESS THO)
+# exit code -1073741819 (0xC0000005)" might crash the whole thing - it's an issue but it's to do with monitoring the gpu (most likely)
+# can't really do anything to fix it (at least without completely changing how at least amd is monitored and i'm not doing it at this point

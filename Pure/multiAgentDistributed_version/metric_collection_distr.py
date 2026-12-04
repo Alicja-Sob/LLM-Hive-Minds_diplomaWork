@@ -12,6 +12,7 @@ from adlx import ADLX
 
 
 _process_cache = {}
+tracked_processes = {}
 
 
 def get_cached_process(pid):
@@ -66,18 +67,34 @@ def get_system_metrics(include_ollama=True, include_gpu=True):
                 pass
 
     pids = set()
-    cpu_total = 0.0
     ram_total = 0
+    current_time = time.perf_counter()
+    current_processes = {}
+    cpu_total = 0.0
 
     for process in processes.values():
         try:
             if process.is_running():
-                cpu_total += process.cpu_percent(interval=None)
+                create_time = process.create_time()
+                cpu_times = process.cpu_times()
+                cpu_time = cpu_times.user + cpu_times.system
+
+                previous = tracked_processes.get(process.pid)
+
+                if previous is not None and previous[0] == create_time:
+                    elapsed_time = current_time - previous[2]
+                    if elapsed_time > 0:
+                        cpu_total += max(0, cpu_time - previous[1]) / elapsed_time * 100
+
+                current_processes[process.pid] = (create_time, cpu_time, current_time)
                 ram_total += process.memory_info().rss
                 pids.add(process.pid)
 
         except (psutil.NoSuchProcess, psutil.AccessDenied):
             _process_cache.pop(process.pid, None)
+
+    tracked_processes.clear()
+    tracked_processes.update(current_processes)
 
     metrics["cpu_percent"] = cpu_total
     metrics["ram_used_mb"] = ram_total / (1024 * 1024)

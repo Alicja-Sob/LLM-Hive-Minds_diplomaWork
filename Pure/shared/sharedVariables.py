@@ -9,8 +9,13 @@ MODEL = "phi4-mini-reasoning"
 
 MODEL_NAME_ONLY = normalized = ''.join(c for c in MODEL if c.isascii() and c.isalnum())
 
-DATASET = "MMLU_history"
+#QUESTION_DIRECTORY = "Mathematics"
+#DATASET = "AQUARAT" # 50q
+#DATASET = "MMLU_math" # 80q
+
 QUESTION_DIRECTORY = "OtherCategories"
+DATASET = "MMLU_moralityAndPhilosophy" # 20q
+#DATASET = "MMLU_history" # 20q
 
 COMPUTER = "AS_personal" # to divide the results based on who is running the program without making the file names even longer
 
