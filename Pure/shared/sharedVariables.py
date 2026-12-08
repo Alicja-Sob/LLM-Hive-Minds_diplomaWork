@@ -14,8 +14,8 @@ MODEL_NAME_ONLY = normalized = ''.join(c for c in MODEL if c.isascii() and c.isa
 #DATASET = "MMLU_math" # 80q
 
 QUESTION_DIRECTORY = "OtherCategories"
-DATASET = "MMLU_moralityAndPhilosophy" # 20q
-#DATASET = "MMLU_history" # 20q
+#DATASET = "MMLU_moralityAndPhilosophy" # 20q
+DATASET = "MMLU_history" # 20q
 
 COMPUTER = "AS_personal" # to divide the results based on who is running the program without making the file names even longer
 

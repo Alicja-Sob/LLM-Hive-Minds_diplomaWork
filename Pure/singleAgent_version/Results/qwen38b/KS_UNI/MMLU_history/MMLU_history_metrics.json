@@ -1,0 +1,3530 @@
+[
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 91.03125,
+        "gpu_vram_used_mb": 538.875,
+        "gpu_app_vram_used_mb": 0.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:34.885735"
+    },
+    {
+        "cpu_percent": 10.69343431591429,
+        "ram_used_mb": 372.91796875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 4.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 4
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:35.909022"
+    },
+    {
+        "cpu_percent": 17.50481154989256,
+        "ram_used_mb": 534.51171875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:36.937207"
+    },
+    {
+        "cpu_percent": 5.829110610670905,
+        "ram_used_mb": 649.8828125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:37.966587"
+    },
+    {
+        "cpu_percent": 4.880609714960705,
+        "ram_used_mb": 764.76171875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:38.991292"
+    },
+    {
+        "cpu_percent": 5.836355825552674,
+        "ram_used_mb": 880.16015625,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:40.019030"
+    },
+    {
+        "cpu_percent": 4.856254403488497,
+        "ram_used_mb": 995.51171875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:41.048744"
+    },
+    {
+        "cpu_percent": 2.926045784547734,
+        "ram_used_mb": 1110.57421875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:42.074111"
+    },
+    {
+        "cpu_percent": 5.8303907610410866,
+        "ram_used_mb": 1225.83984375,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:43.103015"
+    },
+    {
+        "cpu_percent": 3.8868670783078207,
+        "ram_used_mb": 1341.12109375,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:44.132152"
+    },
+    {
+        "cpu_percent": 6.80676960151582,
+        "ram_used_mb": 1456.37890625,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:45.160463"
+    },
+    {
+        "cpu_percent": 4.859866479039955,
+        "ram_used_mb": 1571.6328125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:46.189329"
+    },
+    {
+        "cpu_percent": 3.9030648894120925,
+        "ram_used_mb": 1686.6328125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:47.214444"
+    },
+    {
+        "cpu_percent": 4.862083316422544,
+        "ram_used_mb": 1801.8828125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:48.242655"
+    },
+    {
+        "cpu_percent": 3.8865512314257646,
+        "ram_used_mb": 1917.1328125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:49.271759"
+    },
+    {
+        "cpu_percent": 5.828114088782064,
+        "ram_used_mb": 2032.3828125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:50.301229"
+    },
+    {
+        "cpu_percent": 3.8854620306537746,
+        "ram_used_mb": 2146.8828125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:51.330665"
+    },
+    {
+        "cpu_percent": 5.829306435473919,
+        "ram_used_mb": 2262.38671875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:52.360000"
+    },
+    {
+        "cpu_percent": 3.8921789104321562,
+        "ram_used_mb": 2377.38671875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:53.387935"
+    },
+    {
+        "cpu_percent": 6.807768853852053,
+        "ram_used_mb": 2484.89453125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:54.416341"
+    },
+    {
+        "cpu_percent": 2.9143217216529993,
+        "ram_used_mb": 2600.14453125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:55.446021"
+    },
+    {
+        "cpu_percent": 3.8847856110711843,
+        "ram_used_mb": 2715.64453125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:56.475997"
+    },
+    {
+        "cpu_percent": 5.8480911595135705,
+        "ram_used_mb": 2829.91015625,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:57.501886"
+    },
+    {
+        "cpu_percent": 2.913029508587221,
+        "ram_used_mb": 2934.16015625,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:58.531647"
+    },
+    {
+        "cpu_percent": 4.850592044430969,
+        "ram_used_mb": 3041.6875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:41:59.562562"
+    },
+    {
+        "cpu_percent": 5.819209277518328,
+        "ram_used_mb": 3149.6953125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:00.593461"
+    },
+    {
+        "cpu_percent": 4.8591057298450835,
+        "ram_used_mb": 3265.2578125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:01.622409"
+    },
+    {
+        "cpu_percent": 4.8595317126963575,
+        "ram_used_mb": 3366.2734375,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:02.651299"
+    },
+    {
+        "cpu_percent": 2.929229667683561,
+        "ram_used_mb": 3478.53125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:03.675677"
+    },
+    {
+        "cpu_percent": 3.9020789291372746,
+        "ram_used_mb": 3556.28125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:04.701114"
+    },
+    {
+        "cpu_percent": 5.830713212461564,
+        "ram_used_mb": 3669.78125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:05.729804"
+    },
+    {
+        "cpu_percent": 3.8893765816100903,
+        "ram_used_mb": 3785.03125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:06.758304"
+    },
+    {
+        "cpu_percent": 4.861495251611883,
+        "ram_used_mb": 3898.28125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:07.786786"
+    },
+    {
+        "cpu_percent": 3.8853167895881233,
+        "ram_used_mb": 3984.28515625,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:08.816056"
+    },
+    {
+        "cpu_percent": 4.8608460046184065,
+        "ram_used_mb": 4098.03515625,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:09.844646"
+    },
+    {
+        "cpu_percent": 4.858182402414454,
+        "ram_used_mb": 4210.01953125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:10.875042"
+    },
+    {
+        "cpu_percent": 3.8837715759021276,
+        "ram_used_mb": 4267.76953125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:11.904039"
+    },
+    {
+        "cpu_percent": 4.859250719309475,
+        "ram_used_mb": 4360.01953125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:12.932801"
+    },
+    {
+        "cpu_percent": 3.8843331282805114,
+        "ram_used_mb": 4471.26953125,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:13.963858"
+    },
+    {
+        "cpu_percent": 4.843797311476031,
+        "ram_used_mb": 4540.02734375,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:14.995007"
+    },
+    {
+        "cpu_percent": 3.88706890168054,
+        "ram_used_mb": 4652.0390625,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:16.024115"
+    },
+    {
+        "cpu_percent": 4.877610771049955,
+        "ram_used_mb": 4752.046875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:17.049334"
+    },
+    {
+        "cpu_percent": 4.854768196654261,
+        "ram_used_mb": 4818.796875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:18.078936"
+    },
+    {
+        "cpu_percent": 2.9157502338265,
+        "ram_used_mb": 4910.796875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:19.108080"
+    },
+    {
+        "cpu_percent": 5.847002582655239,
+        "ram_used_mb": 5012.8046875,
+        "gpu_vram_used_mb": 740.75,
+        "gpu_app_vram_used_mb": 194.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:20.134110"
+    },
+    {
+        "cpu_percent": 56.89955854326578,
+        "ram_used_mb": 814.484375,
+        "gpu_vram_used_mb": 6092.75,
+        "gpu_app_vram_used_mb": 5546.0,
+        "gpu_util_percent": 53.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 53
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:21.170255"
+    },
+    {
+        "cpu_percent": 29.104309349834605,
+        "ram_used_mb": 887.6171875,
+        "gpu_vram_used_mb": 6100.75,
+        "gpu_app_vram_used_mb": 5554.0,
+        "gpu_util_percent": 2.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 2
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:22.203066"
+    },
+    {
+        "cpu_percent": 164.64843281628663,
+        "ram_used_mb": 925.48046875,
+        "gpu_vram_used_mb": 6120.75,
+        "gpu_app_vram_used_mb": 5574.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:23.239513"
+    },
+    {
+        "cpu_percent": 31.887919613379285,
+        "ram_used_mb": 1043.796875,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 63.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 63
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:24.274664"
+    },
+    {
+        "cpu_percent": 93.95029073489934,
+        "ram_used_mb": 1198.62890625,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:25.296473"
+    },
+    {
+        "cpu_percent": 101.81983571406016,
+        "ram_used_mb": 1226.015625,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:26.317785"
+    },
+    {
+        "cpu_percent": 101.77485452615402,
+        "ram_used_mb": 1199.70703125,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:27.339637"
+    },
+    {
+        "cpu_percent": 100.79456709535191,
+        "ram_used_mb": 1199.7109375,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:28.361783"
+    },
+    {
+        "cpu_percent": 66.54560637761391,
+        "ram_used_mb": 1202.38671875,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:29.387337"
+    },
+    {
+        "cpu_percent": 104.38513066062224,
+        "ram_used_mb": 1202.390625,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:30.411687"
+    },
+    {
+        "cpu_percent": 101.54747494044051,
+        "ram_used_mb": 1202.453125,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:31.436027"
+    },
+    {
+        "cpu_percent": 102.53077613106218,
+        "ram_used_mb": 1202.53515625,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:32.460385"
+    },
+    {
+        "cpu_percent": 103.38169855247482,
+        "ram_used_mb": 1202.55078125,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:33.485331"
+    },
+    {
+        "cpu_percent": 103.47044337783488,
+        "ram_used_mb": 1202.57421875,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:34.507462"
+    },
+    {
+        "cpu_percent": 220.99940686169845,
+        "ram_used_mb": 1338.98828125,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 97.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 97
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:35.533840"
+    },
+    {
+        "cpu_percent": 101.4337640113058,
+        "ram_used_mb": 1339.03125,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:36.557672"
+    },
+    {
+        "cpu_percent": 105.44720725933212,
+        "ram_used_mb": 1339.140625,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 97.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 97
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:37.581869"
+    },
+    {
+        "cpu_percent": 102.52278760816507,
+        "ram_used_mb": 1339.16015625,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 97.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 97
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:38.606606"
+    },
+    {
+        "cpu_percent": 103.43766895782917,
+        "ram_used_mb": 1339.19140625,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:39.630650"
+    },
+    {
+        "cpu_percent": 103.51679926901856,
+        "ram_used_mb": 1339.19921875,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:40.655439"
+    },
+    {
+        "cpu_percent": 101.4470936277661,
+        "ram_used_mb": 1339.20703125,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 95.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 95
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:41.680881"
+    },
+    {
+        "cpu_percent": 102.4593492262359,
+        "ram_used_mb": 1339.2109375,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:42.704969"
+    },
+    {
+        "cpu_percent": 28.52094238103807,
+        "ram_used_mb": 1339.2265625,
+        "gpu_vram_used_mb": 6126.75,
+        "gpu_app_vram_used_mb": 5580.0,
+        "gpu_util_percent": 0.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 0
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:43.893419"
+    },
+    {
+        "cpu_percent": 160.47353140248717,
+        "ram_used_mb": 1506.1796875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:44.919390"
+    },
+    {
+        "cpu_percent": 100.4632161872993,
+        "ram_used_mb": 1506.234375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:45.944226"
+    },
+    {
+        "cpu_percent": 103.43156291685631,
+        "ram_used_mb": 1506.30078125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:46.969105"
+    },
+    {
+        "cpu_percent": 103.47929517710547,
+        "ram_used_mb": 1506.3359375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:47.993501"
+    },
+    {
+        "cpu_percent": 105.36139137248773,
+        "ram_used_mb": 1621.03125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 89.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 89
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:49.019016"
+    },
+    {
+        "cpu_percent": 102.34279749839853,
+        "ram_used_mb": 1621.05078125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:50.045098"
+    },
+    {
+        "cpu_percent": 104.34280691432252,
+        "ram_used_mb": 1621.1484375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:51.069710"
+    },
+    {
+        "cpu_percent": 103.43664082107759,
+        "ram_used_mb": 1621.19140625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:52.094938"
+    },
+    {
+        "cpu_percent": 104.31515236027583,
+        "ram_used_mb": 1728.4609375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:53.121148"
+    },
+    {
+        "cpu_percent": 102.40686054377899,
+        "ram_used_mb": 1728.5,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:54.145626"
+    },
+    {
+        "cpu_percent": 103.44371515130568,
+        "ram_used_mb": 1728.59375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:55.170559"
+    },
+    {
+        "cpu_percent": 102.43303980273713,
+        "ram_used_mb": 1728.27734375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:56.196665"
+    },
+    {
+        "cpu_percent": 106.2065162747259,
+        "ram_used_mb": 1861.29296875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 87.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 87
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:57.222651"
+    },
+    {
+        "cpu_percent": 102.43243054047343,
+        "ram_used_mb": 1861.29296875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:58.246352"
+    },
+    {
+        "cpu_percent": 102.4880218634107,
+        "ram_used_mb": 1861.390625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:42:59.271221"
+    },
+    {
+        "cpu_percent": 103.51752945961834,
+        "ram_used_mb": 1861.4140625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:00.295539"
+    },
+    {
+        "cpu_percent": 104.37492583842103,
+        "ram_used_mb": 1983.5859375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:01.320576"
+    },
+    {
+        "cpu_percent": 102.49763583825198,
+        "ram_used_mb": 1983.64453125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 97.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 97
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:02.344281"
+    },
+    {
+        "cpu_percent": 103.47344502023205,
+        "ram_used_mb": 1983.7109375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:03.369846"
+    },
+    {
+        "cpu_percent": 103.41016107653425,
+        "ram_used_mb": 1983.73046875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:04.394124"
+    },
+    {
+        "cpu_percent": 102.59069477435555,
+        "ram_used_mb": 1983.73828125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:05.417204"
+    },
+    {
+        "cpu_percent": 103.55517255817362,
+        "ram_used_mb": 1983.7421875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 90.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 90
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:06.441786"
+    },
+    {
+        "cpu_percent": 102.4583415361292,
+        "ram_used_mb": 1983.74609375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:07.465757"
+    },
+    {
+        "cpu_percent": 106.300471049226,
+        "ram_used_mb": 2144.921875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:08.491523"
+    },
+    {
+        "cpu_percent": 101.4871995703431,
+        "ram_used_mb": 2144.96875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:09.516225"
+    },
+    {
+        "cpu_percent": 102.45273036671477,
+        "ram_used_mb": 2145.0625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:10.541805"
+    },
+    {
+        "cpu_percent": 103.43396287604544,
+        "ram_used_mb": 2145.1015625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:11.565931"
+    },
+    {
+        "cpu_percent": 103.42258799886966,
+        "ram_used_mb": 2145.125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:12.590926"
+    },
+    {
+        "cpu_percent": 103.52690346754576,
+        "ram_used_mb": 2145.15625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:13.615198"
+    },
+    {
+        "cpu_percent": 104.31406054593347,
+        "ram_used_mb": 2308.640625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:14.642226"
+    },
+    {
+        "cpu_percent": 104.12309502313114,
+        "ram_used_mb": 2308.69921875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:15.668761"
+    },
+    {
+        "cpu_percent": 102.447782726285,
+        "ram_used_mb": 2308.8046875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:16.694292"
+    },
+    {
+        "cpu_percent": 102.33070788536084,
+        "ram_used_mb": 2308.83203125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:17.719263"
+    },
+    {
+        "cpu_percent": 104.38794563607296,
+        "ram_used_mb": 2308.875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:18.744207"
+    },
+    {
+        "cpu_percent": 104.36667190068759,
+        "ram_used_mb": 2443.0078125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:19.769603"
+    },
+    {
+        "cpu_percent": 103.41416631017447,
+        "ram_used_mb": 2443.046875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:20.794971"
+    },
+    {
+        "cpu_percent": 101.4297931814492,
+        "ram_used_mb": 2443.140625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:21.819998"
+    },
+    {
+        "cpu_percent": 103.42019310759237,
+        "ram_used_mb": 2443.15625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:22.843875"
+    },
+    {
+        "cpu_percent": 102.5397245023642,
+        "ram_used_mb": 2443.19140625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:23.869154"
+    },
+    {
+        "cpu_percent": 105.33079432933098,
+        "ram_used_mb": 2588.28125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:24.894849"
+    },
+    {
+        "cpu_percent": 103.40278509474494,
+        "ram_used_mb": 2588.28515625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:25.918953"
+    },
+    {
+        "cpu_percent": 102.46887142344123,
+        "ram_used_mb": 2588.3671875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:26.943327"
+    },
+    {
+        "cpu_percent": 102.50492315509814,
+        "ram_used_mb": 2588.42578125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:27.969231"
+    },
+    {
+        "cpu_percent": 104.28622475205844,
+        "ram_used_mb": 2588.4375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:28.993457"
+    },
+    {
+        "cpu_percent": 101.5662099443777,
+        "ram_used_mb": 2588.4609375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:30.014992"
+    },
+    {
+        "cpu_percent": 104.62540486202157,
+        "ram_used_mb": 2591.53125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:31.042011"
+    },
+    {
+        "cpu_percent": 102.36332985304877,
+        "ram_used_mb": 2591.57421875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:32.066094"
+    },
+    {
+        "cpu_percent": 102.57178289914039,
+        "ram_used_mb": 2591.6640625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:33.089649"
+    },
+    {
+        "cpu_percent": 103.54084356505251,
+        "ram_used_mb": 2591.67578125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:34.113268"
+    },
+    {
+        "cpu_percent": 101.57708176747128,
+        "ram_used_mb": 2591.6875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:35.138114"
+    },
+    {
+        "cpu_percent": 103.39097839115627,
+        "ram_used_mb": 2591.69921875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:36.162279"
+    },
+    {
+        "cpu_percent": 102.52388986586388,
+        "ram_used_mb": 2591.70703125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:37.187375"
+    },
+    {
+        "cpu_percent": 102.46656060336217,
+        "ram_used_mb": 2763.33984375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:38.209584"
+    },
+    {
+        "cpu_percent": 103.66338399403972,
+        "ram_used_mb": 2763.33984375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:39.234190"
+    },
+    {
+        "cpu_percent": 103.56153856283441,
+        "ram_used_mb": 2763.375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:40.258761"
+    },
+    {
+        "cpu_percent": 104.35919230807725,
+        "ram_used_mb": 2763.5234375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:41.283877"
+    },
+    {
+        "cpu_percent": 101.46133541918309,
+        "ram_used_mb": 2763.54296875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:42.308752"
+    },
+    {
+        "cpu_percent": 103.38151585261261,
+        "ram_used_mb": 2763.5546875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:43.333898"
+    },
+    {
+        "cpu_percent": 105.30321170586926,
+        "ram_used_mb": 2918.84375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:44.360264"
+    },
+    {
+        "cpu_percent": 102.8909315514577,
+        "ram_used_mb": 2918.89453125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:45.389048"
+    },
+    {
+        "cpu_percent": 103.51764480719898,
+        "ram_used_mb": 2918.99609375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:46.413605"
+    },
+    {
+        "cpu_percent": 102.4297200737917,
+        "ram_used_mb": 2919.0,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:47.438784"
+    },
+    {
+        "cpu_percent": 104.39090579173457,
+        "ram_used_mb": 3028.93359375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 74.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 74
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:48.464437"
+    },
+    {
+        "cpu_percent": 103.35670609083476,
+        "ram_used_mb": 3028.93359375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:49.489588"
+    },
+    {
+        "cpu_percent": 103.40472585510913,
+        "ram_used_mb": 3029.01171875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:50.513518"
+    },
+    {
+        "cpu_percent": 102.5306403691987,
+        "ram_used_mb": 3029.06640625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:51.537844"
+    },
+    {
+        "cpu_percent": 103.4995451727869,
+        "ram_used_mb": 3029.07421875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:52.562792"
+    },
+    {
+        "cpu_percent": 101.48516562813407,
+        "ram_used_mb": 3029.08984375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:53.587734"
+    },
+    {
+        "cpu_percent": 104.3832387174814,
+        "ram_used_mb": 3029.1171875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:54.612538"
+    },
+    {
+        "cpu_percent": 102.46301183106942,
+        "ram_used_mb": 3029.1171875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:55.637275"
+    },
+    {
+        "cpu_percent": 101.49754424790281,
+        "ram_used_mb": 3029.1328125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:56.662408"
+    },
+    {
+        "cpu_percent": 105.32525329094132,
+        "ram_used_mb": 3029.1328125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:57.687647"
+    },
+    {
+        "cpu_percent": 102.42367033276194,
+        "ram_used_mb": 3029.14453125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:58.711145"
+    },
+    {
+        "cpu_percent": 103.571527023748,
+        "ram_used_mb": 3029.15234375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:43:59.735876"
+    },
+    {
+        "cpu_percent": 102.45691576669681,
+        "ram_used_mb": 3029.15625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:00.760816"
+    },
+    {
+        "cpu_percent": 103.45456468099904,
+        "ram_used_mb": 3029.16015625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:01.784925"
+    },
+    {
+        "cpu_percent": 103.48797925796244,
+        "ram_used_mb": 3029.1640625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:02.809042"
+    },
+    {
+        "cpu_percent": 102.50006202727926,
+        "ram_used_mb": 3029.19140625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:03.834082"
+    },
+    {
+        "cpu_percent": 101.48770237369071,
+        "ram_used_mb": 3029.203125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:04.858710"
+    },
+    {
+        "cpu_percent": 103.44647497146443,
+        "ram_used_mb": 3029.21484375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:05.883422"
+    },
+    {
+        "cpu_percent": 104.41783944905727,
+        "ram_used_mb": 3029.21484375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:06.908361"
+    },
+    {
+        "cpu_percent": 102.45085191597983,
+        "ram_used_mb": 3029.2265625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:07.933427"
+    },
+    {
+        "cpu_percent": 103.40746029186634,
+        "ram_used_mb": 3029.2265625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:08.958447"
+    },
+    {
+        "cpu_percent": 103.37964220519136,
+        "ram_used_mb": 3029.265625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:09.983974"
+    },
+    {
+        "cpu_percent": 103.36597912479745,
+        "ram_used_mb": 3029.26953125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:11.008563"
+    },
+    {
+        "cpu_percent": 100.44268856996824,
+        "ram_used_mb": 3378.5234375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:12.035310"
+    },
+    {
+        "cpu_percent": 102.38888200705092,
+        "ram_used_mb": 3378.5390625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:13.059953"
+    },
+    {
+        "cpu_percent": 102.4368051594677,
+        "ram_used_mb": 3378.65625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 97.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 97
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:14.084928"
+    },
+    {
+        "cpu_percent": 104.3871227786907,
+        "ram_used_mb": 3378.6796875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:15.109838"
+    },
+    {
+        "cpu_percent": 102.47979865222963,
+        "ram_used_mb": 3378.69140625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:16.133596"
+    },
+    {
+        "cpu_percent": 103.51223184123575,
+        "ram_used_mb": 3378.7109375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 97.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 97
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:17.158525"
+    },
+    {
+        "cpu_percent": 103.45524633540212,
+        "ram_used_mb": 3378.71875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:18.183448"
+    },
+    {
+        "cpu_percent": 102.40356777959377,
+        "ram_used_mb": 3378.7265625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:19.208848"
+    },
+    {
+        "cpu_percent": 103.36974464967767,
+        "ram_used_mb": 3526.828125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:20.235117"
+    },
+    {
+        "cpu_percent": 102.32783556324394,
+        "ram_used_mb": 3526.828125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:21.259997"
+    },
+    {
+        "cpu_percent": 104.427557753357,
+        "ram_used_mb": 3526.9296875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:22.284235"
+    },
+    {
+        "cpu_percent": 103.48440302807165,
+        "ram_used_mb": 3526.96484375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:23.308343"
+    },
+    {
+        "cpu_percent": 101.58343977977479,
+        "ram_used_mb": 3526.96484375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:24.332604"
+    },
+    {
+        "cpu_percent": 103.46471773184984,
+        "ram_used_mb": 3526.9765625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:25.357778"
+    },
+    {
+        "cpu_percent": 105.27984064483775,
+        "ram_used_mb": 3646.3671875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:26.384187"
+    },
+    {
+        "cpu_percent": 102.32045773939876,
+        "ram_used_mb": 3646.3671875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:27.409585"
+    },
+    {
+        "cpu_percent": 103.07069487974884,
+        "ram_used_mb": 3646.45703125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:28.438335"
+    },
+    {
+        "cpu_percent": 102.40147382041813,
+        "ram_used_mb": 3646.5,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:29.463247"
+    },
+    {
+        "cpu_percent": 105.36520543111367,
+        "ram_used_mb": 3646.515625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:30.487438"
+    },
+    {
+        "cpu_percent": 102.53910776134566,
+        "ram_used_mb": 3646.52734375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:31.511992"
+    },
+    {
+        "cpu_percent": 103.5260783025978,
+        "ram_used_mb": 3646.53125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:32.534884"
+    },
+    {
+        "cpu_percent": 101.61100030015584,
+        "ram_used_mb": 3646.546875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:33.558881"
+    },
+    {
+        "cpu_percent": 103.53964316397199,
+        "ram_used_mb": 3646.546875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:34.584609"
+    },
+    {
+        "cpu_percent": 104.22694569984992,
+        "ram_used_mb": 3799.296875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:35.610588"
+    },
+    {
+        "cpu_percent": 103.3536066143932,
+        "ram_used_mb": 3799.3203125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:36.635146"
+    },
+    {
+        "cpu_percent": 101.52141852482472,
+        "ram_used_mb": 3799.421875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:37.660101"
+    },
+    {
+        "cpu_percent": 104.47502421304904,
+        "ram_used_mb": 3799.44921875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:38.684048"
+    },
+    {
+        "cpu_percent": 102.55331530744013,
+        "ram_used_mb": 3799.50390625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:39.708074"
+    },
+    {
+        "cpu_percent": 103.44305777543198,
+        "ram_used_mb": 3799.52734375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:40.731586"
+    },
+    {
+        "cpu_percent": 101.6331481390906,
+        "ram_used_mb": 3799.5703125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:41.756607"
+    },
+    {
+        "cpu_percent": 105.31654753386263,
+        "ram_used_mb": 3799.609375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:42.781486"
+    },
+    {
+        "cpu_percent": 102.4710958433225,
+        "ram_used_mb": 3799.6484375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:43.805534"
+    },
+    {
+        "cpu_percent": 101.56139571864077,
+        "ram_used_mb": 3799.67578125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:44.829403"
+    },
+    {
+        "cpu_percent": 102.51895977310244,
+        "ram_used_mb": 3799.6875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:45.854431"
+    },
+    {
+        "cpu_percent": 105.38196537867982,
+        "ram_used_mb": 3799.671875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:46.879367"
+    },
+    {
+        "cpu_percent": 101.47554150591145,
+        "ram_used_mb": 3799.67578125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:47.904508"
+    },
+    {
+        "cpu_percent": 103.39289500872393,
+        "ram_used_mb": 3799.69921875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:48.929814"
+    },
+    {
+        "cpu_percent": 103.35871627411993,
+        "ram_used_mb": 4028.625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 81.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 81
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:49.955616"
+    },
+    {
+        "cpu_percent": 104.30887178786884,
+        "ram_used_mb": 4028.62890625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:50.980999"
+    },
+    {
+        "cpu_percent": 102.5272169021967,
+        "ram_used_mb": 4028.71484375,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:52.004808"
+    },
+    {
+        "cpu_percent": 103.49931930852914,
+        "ram_used_mb": 4028.765625,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:53.029031"
+    },
+    {
+        "cpu_percent": 102.5316190453972,
+        "ram_used_mb": 4028.78125,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 98.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 98
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:54.052753"
+    },
+    {
+        "cpu_percent": 103.46981798186506,
+        "ram_used_mb": 4028.79296875,
+        "gpu_vram_used_mb": 6128.75,
+        "gpu_app_vram_used_mb": 5582.0,
+        "gpu_util_percent": 90.0,
+        "gpu_util_percent_by_device": [
+            {
+                "version": "NVIDIA",
+                "gpu_index": 0,
+                "utilization": 90
+            }
+        ],
+        "gpu_version": [
+            "NVIDIA"
+        ],
+        "timestamp": "2026-12-08T21:44:55.077830"
+    }
+]
