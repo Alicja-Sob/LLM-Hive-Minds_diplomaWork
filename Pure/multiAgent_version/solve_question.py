@@ -197,7 +197,7 @@ async def handle_calculations( user_input: str, research: str, max_tokens: int,v
                 print(f"\nLOOP NO: {loop_count}:")
                 print("CURRENT POSSIBLE ANSWERS:", current_results)
 
-            consensus = await check_evaluators_consensus(evaluators, user_input, research, current_results, 1000)
+            consensus = await check_evaluators_consensus(evaluators, user_input, research, current_results, 16000)
 
             if not isinstance(consensus, list) :
                 if sv.CONSOLE_LOGS:

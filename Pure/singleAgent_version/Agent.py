@@ -44,7 +44,7 @@ class Agent():
             {"role": "user", "content": user_input}
         ]
 
-    async def ollama_chat(self, prompt: list[dict], temperature: float = 0.7, max_tokens: int = 2000):
+    async def ollama_chat(self, prompt: list[dict], temperature: float = 0.7, max_tokens: int = 16000):
         """Get a response from Ollama /api/chat"""
         package = {
             "model": self.model,

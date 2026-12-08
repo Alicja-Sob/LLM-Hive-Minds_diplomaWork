@@ -3,9 +3,9 @@
 import os
 
 #MODEL = "qwen3:1.7b"
-MODEL = "phi4-mini-reasoning"
+#MODEL = "phi4-mini-reasoning"
 #MODEL = "qwen3:4b"
-#MODEL = "qwen3:8b"
+MODEL = "qwen3:8b"
 
 MODEL_NAME_ONLY = normalized = ''.join(c for c in MODEL if c.isascii() and c.isalnum())
 

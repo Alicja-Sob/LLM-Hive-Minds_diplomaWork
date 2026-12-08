@@ -52,7 +52,7 @@ class Agent():
     import time
     import asyncio
 
-    async def ollama_chat(self, temperature: float = 0.7, max_tokens: int = 2000):
+    async def ollama_chat(self, temperature: float = 0.7, max_tokens: int = 16000):
         package = {
             "model": self.model,
             "messages": self.history,

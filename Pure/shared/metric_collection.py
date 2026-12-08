@@ -1,6 +1,9 @@
 import psutil
 import pynvml
-from adlx import ADLX
+try:
+    from adlx import ADLX
+except ImportError:
+    ADLX = None
 import os
 import asyncio
 import time

@@ -94,7 +94,7 @@ async def main():
         else:
             question_input = input("> ")
 
-        result = await handle_calculations(user_input=question_input, max_tokens=3000)
+        result = await handle_calculations(user_input=question_input, max_tokens=16000)
 
         print("\nAGENT'S RESULT: ", result)
 
@@ -155,7 +155,7 @@ async def process_question_bank(input_file: str,output_file: str,metrics_file: s
             print(f"Calculating question: {idx + 1}/{len(questions)}")
 
             try:
-                answer = await handle_calculations(user_input=question_text,max_tokens=3000)
+                answer = await handle_calculations(user_input=question_text,max_tokens=16000)
 
                 is_correct = verify_answer(answer,q)
 

@@ -59,9 +59,9 @@ async def process_question_bank(input_file: str, output_file: str, metrics_file:
 
             try:
                 research = await handle_research(agent=agent_researcher, user_input=question_text, temperature=0.15,
-                                                 max_tokens=2000)
+                                                 max_tokens=16000)
                 answer = await handle_calculations( user_input=question_text,
-                                                   research=research, max_tokens=3000,version=1,evaluators=evaluators,)
+                                                   research=research, max_tokens=16000,version=1,evaluators=evaluators,)
 
                 is_correct = verify_answer(answer, q)
 

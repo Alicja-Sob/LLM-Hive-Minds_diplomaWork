@@ -186,7 +186,7 @@ async def process_question_bank(input_file: str, output_file: str,metrics_file: 
             print(f"Calculating question: " f"{idx + 1}/{len(questions)} ---")
 
             try:
-                research = await handle_research(agent=agent_researcher,user_input=question_text,temperature=0.15, max_tokens=2000)
+                research = await handle_research(agent=agent_researcher,user_input=question_text,temperature=0.15, max_tokens=16000)
                 answer = await handle_distributed_calculations(question=question_text,research=research)
 
                 is_correct = verify_answer(answer, q)

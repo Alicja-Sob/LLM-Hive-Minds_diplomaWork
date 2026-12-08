@@ -111,7 +111,7 @@ async def run_distributed_worker(worker_id: int, run_id: str, question: str, res
         agent=agent,
         start_input=start_input,
         shared_state=shared_state,
-        max_tokens=2000
+        max_tokens=16000
     )
 
     if sv.CONSOLE_LOGS:

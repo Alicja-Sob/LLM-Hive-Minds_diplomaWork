@@ -47,7 +47,7 @@ class Agent():
     def clear_history(self):
         self.history = [{"role": "system", "content": self.role}]
 
-    async def ollama_chat(self, temperature: float = 0.7, max_tokens: int = 2000):
+    async def ollama_chat(self, temperature: float = 0.7, max_tokens: int = 16000):
         package = {
             "model": self.model,
             "messages": self.history,
