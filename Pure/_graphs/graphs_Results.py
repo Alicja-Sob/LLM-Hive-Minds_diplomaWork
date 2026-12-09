@@ -1,4 +1,3 @@
-
 import json
 import os
 from collections import Counter
@@ -52,7 +51,10 @@ def get_statistics(results):
             correct += 1
 
         elif result.get("is_correct") is False:
-            incorrect += 1
+            if result.get("generated_answer") is None:
+                errors["null"] += 1
+            else:
+                incorrect += 1
 
     return correct, incorrect, errors
 
@@ -230,4 +232,3 @@ if __name__ == "__main__":
         plot_correctness(correct, incorrect, subtitle,f"{filename_prefix}_poprawnosc.png")
         plot_correctness_with_errors(correct, incorrect, errors, subtitle,f"{filename_prefix}_{file_name}_rozkladWynikow.png")
         plot_error_distribution(errors, subtitle,f"{filename_prefix}_{file_name}_typyBledow.png")
-
