@@ -20,9 +20,9 @@ plt.rcParams.update({
 })
 
 COLORS = {
-    "correct": "#66C2A5",
-    "incorrect": "#FC8D62",
-    "error": "#8DA0CB",
+    "correct": "#6dca06",
+    "incorrect": "#f94d4d",
+    "error": "#f4a671",
 }
 
 ERROR_COLOR_PALETTE = "Set3"
