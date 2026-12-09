@@ -9,15 +9,15 @@ MODEL = "qwen3:8b"
 
 MODEL_NAME_ONLY = normalized = ''.join(c for c in MODEL if c.isascii() and c.isalnum())
 
-#QUESTION_DIRECTORY = "Mathematics"
+QUESTION_DIRECTORY = "Mathematics"
 #DATASET = "AQUARAT" # 50q
-#DATASET = "MMLU_math" # 80q
+DATASET = "MMLU_math" # 80q
 
-QUESTION_DIRECTORY = "OtherCategories"
+#QUESTION_DIRECTORY = "OtherCategories"
 #DATASET = "MMLU_moralityAndPhilosophy" # 20q
-DATASET = "MMLU_history" # 20q
+#DATASET = "MMLU_history" # 20q
 
-COMPUTER = "AS_personal" # to divide the results based on who is running the program without making the file names even longer
+COMPUTER = "KS_UNI" # to divide the results based on who is running the program without making the file names even longer
 
 CALCULATION_RUNS = 3
 
