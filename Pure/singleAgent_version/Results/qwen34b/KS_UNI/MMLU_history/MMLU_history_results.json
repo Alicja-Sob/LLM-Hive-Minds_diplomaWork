@@ -10,7 +10,7 @@
             "merely a property of a certain kind of matter",
             "C"
         ],
-        "timestamp": "2026-12-10T20:20:34.932644"
+        "timestamp": "2026-12-10T23:15:08.210184"
     },
     {
         "id": 2,
@@ -23,7 +23,7 @@
             "accelerated the rediscovery of classical philosophy in Western Europe",
             "C"
         ],
-        "timestamp": "2026-12-10T20:22:11.046422"
+        "timestamp": "2026-12-10T23:15:19.058477"
     },
     {
         "id": 3,
@@ -36,7 +36,7 @@
             "blamed Germany for World War I",
             "B"
         ],
-        "timestamp": "2026-12-10T20:22:53.599331"
+        "timestamp": "2026-12-10T23:15:23.723991"
     },
     {
         "id": 4,
@@ -49,7 +49,7 @@
             "the potential of the human being is unlimited",
             "D"
         ],
-        "timestamp": "2026-12-10T20:23:23.129921"
+        "timestamp": "2026-12-10T23:15:26.899448"
     },
     {
         "id": 5,
@@ -62,7 +62,7 @@
             "empiricism",
             "C"
         ],
-        "timestamp": "2026-12-10T20:24:22.537049"
+        "timestamp": "2026-12-10T23:15:31.187431"
     },
     {
         "id": 6,
@@ -75,7 +75,7 @@
             "one of the most religiously diverse colonies in British America",
             "A"
         ],
-        "timestamp": "2026-12-10T20:24:49.627848"
+        "timestamp": "2026-12-10T23:15:35.010825"
     },
     {
         "id": 7,
@@ -88,7 +88,7 @@
             "B.Although Washington warned against the influence of political parties, he reluctantly accepted the endorsement of the Federalist party",
             "Although Washington warned against the influence of political parties, he reluctantly accepted the endorsement of the Federalist party"
         ],
-        "timestamp": "2026-12-10T20:25:48.147266"
+        "timestamp": "2026-12-10T23:15:43.480014"
     },
     {
         "id": 8,
@@ -101,7 +101,7 @@
             "D.Debates about the legal status of women",
             "Debates about the legal status of women"
         ],
-        "timestamp": "2026-12-10T20:26:26.218400"
+        "timestamp": "2026-12-10T23:15:51.080089"
     },
     {
         "id": 9,
@@ -114,7 +114,7 @@
             "C.Debates over federal power over the economy",
             "Debates over federal power over the economy"
         ],
-        "timestamp": "2026-12-10T20:27:03.346436"
+        "timestamp": "2026-12-10T23:15:55.962165"
     },
     {
         "id": 10,
@@ -127,7 +127,7 @@
             "C.Insurgence vs. retreat",
             "Insurgence vs. retreat"
         ],
-        "timestamp": "2026-12-10T20:29:17.581810"
+        "timestamp": "2026-12-10T23:16:14.053566"
     },
     {
         "id": 11,
@@ -140,7 +140,7 @@
             "B.Why European states went on to attain military superiority over non-Western powers in the modern era",
             "Why European states went on to attain military superiority over non-Western powers in the modern era"
         ],
-        "timestamp": "2026-12-10T20:30:03.394627"
+        "timestamp": "2026-12-10T23:16:20.716769"
     },
     {
         "id": 12,
@@ -153,7 +153,7 @@
             "B.Sub-Saharan Africans consolidated new states and kingdoms by trading with the Europeans for firearms",
             "Sub-Saharan Africans consolidated new states and kingdoms by trading with the Europeans for firearms"
         ],
-        "timestamp": "2026-12-10T20:31:07.586527"
+        "timestamp": "2026-12-10T23:16:30.432427"
     },
     {
         "id": 13,
@@ -166,12 +166,12 @@
             "A.Mali's wealth came in large part from its exploitation of minerals",
             "Mali's wealth came in large part from its exploitation of minerals"
         ],
-        "timestamp": "2026-12-10T20:32:06.655597"
+        "timestamp": "2026-12-10T23:16:36.754573"
     },
     {
         "id": 14,
         "question": "This question refers to the following information. 'The invaders had brought in wheat and other Eurasian and African grains; peach, pear, orange, and lemon trees; chick-peas, grape vines, melons, onions, radishes, and much more. A Spanish nobleman come to America could require his Indians to furnish his table with the fruits of his ancestors.' Alfred Crosby, historian, 1972. What economic practice is referred to by the phrase 'his Indians' in the quote? Choose the correct answer: A. Slavery, B. Indentured servitude, C. The encomienda system, D. The apprentice system\n",
-        "generated_answer": "C",
+        "generated_answer": "C. The encomienda system",
         "is_correct": true,
         "expected_answers": [
             "C",
@@ -179,7 +179,7 @@
             "C.The encomienda system",
             "The encomienda system"
         ],
-        "timestamp": "2026-12-10T20:32:46.712226"
+        "timestamp": "2026-12-10T23:16:42.187184"
     },
     {
         "id": 15,
@@ -192,7 +192,7 @@
             "D.A diamond rush ensued following the discovery of diamonds on Zulu lands",
             "A diamond rush ensued following the discovery of diamonds on Zulu lands"
         ],
-        "timestamp": "2026-12-10T20:34:18.530759"
+        "timestamp": "2026-12-10T23:16:52.264889"
     },
     {
         "id": 16,
@@ -205,12 +205,12 @@
             "D.conspicuous consumption by elites",
             "conspicuous consumption by elites"
         ],
-        "timestamp": "2026-12-10T20:35:08.792289"
+        "timestamp": "2026-12-10T23:16:58.382537"
     },
     {
         "id": 17,
         "question": "Which of the following is used to remove the soil enclosing site materials? Choose the correct answer: A. brushes, B. trowels, C. dental picks, D. all of the above",
-        "generated_answer": "#no_solution",
+        "generated_answer": null,
         "is_correct": false,
         "expected_answers": [
             "D",
@@ -218,7 +218,7 @@
             "D.all of the above",
             "all of the above"
         ],
-        "timestamp": "2026-12-10T20:39:07.751718"
+        "timestamp": "2026-12-10T23:17:31.665597"
     },
     {
         "id": 18,
@@ -231,7 +231,7 @@
             "B.be used to identify the species of animals killed and likely eaten",
             "be used to identify the species of animals killed and likely eaten"
         ],
-        "timestamp": "2026-12-10T20:39:43.973249"
+        "timestamp": "2026-12-10T23:17:37.221062"
     },
     {
         "id": 19,
@@ -244,12 +244,12 @@
             "C.in the Mesolithic, goods traveled less far but more goods were exchanged",
             "in the Mesolithic, goods traveled less far but more goods were exchanged"
         ],
-        "timestamp": "2026-12-10T20:41:34.654875"
+        "timestamp": "2026-12-10T23:17:47.300951"
     },
     {
         "id": 20,
         "question": "What Mesopotamian institution was set apart and had powers before the advent of social complexity? Choose the correct answer: A. the military, B. the state, C. the temple, D. the hunting association",
-        "generated_answer": "C",
+        "generated_answer": "C. the temple",
         "is_correct": true,
         "expected_answers": [
             "C",
@@ -257,6 +257,6 @@
             "C.the temple",
             "the temple"
         ],
-        "timestamp": "2026-12-10T20:42:15.710173"
+        "timestamp": "2026-12-10T23:17:52.874137"
     }
 ]
