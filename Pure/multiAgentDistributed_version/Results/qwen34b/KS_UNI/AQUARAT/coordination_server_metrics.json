@@ -1,0 +1,3682 @@
+[
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 55.5859375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:19.637970"
+    },
+    {
+        "cpu_percent": 0.9894215207590373,
+        "ram_used_mb": 55.7265625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:20.648641"
+    },
+    {
+        "cpu_percent": 1.9724745088760198,
+        "ram_used_mb": 55.77734375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:21.662594"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 55.78515625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:22.686534"
+    },
+    {
+        "cpu_percent": 1.9516106394237756,
+        "ram_used_mb": 55.80078125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:23.711327"
+    },
+    {
+        "cpu_percent": 0.9758243490727982,
+        "ram_used_mb": 55.8359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:24.736105"
+    },
+    {
+        "cpu_percent": 1.9721738903287191,
+        "ram_used_mb": 55.84765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:25.750210"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 55.86328125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:26.762854"
+    },
+    {
+        "cpu_percent": 1.951893885067639,
+        "ram_used_mb": 55.88671875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:27.787503"
+    },
+    {
+        "cpu_percent": 1.9537043445527509,
+        "ram_used_mb": 55.921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:28.811197"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 55.9375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:29.834738"
+    },
+    {
+        "cpu_percent": 1.9521455202801803,
+        "ram_used_mb": 55.94140625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:30.859251"
+    },
+    {
+        "cpu_percent": 0.9750873302127561,
+        "ram_used_mb": 55.94140625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:31.884800"
+    },
+    {
+        "cpu_percent": 1.934899540314106,
+        "ram_used_mb": 55.953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:32.918450"
+    },
+    {
+        "cpu_percent": 0.9858495834625033,
+        "ram_used_mb": 55.97265625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:33.932798"
+    },
+    {
+        "cpu_percent": 0.9841962984954683,
+        "ram_used_mb": 55.99609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:34.948854"
+    },
+    {
+        "cpu_percent": 0.974520687834274,
+        "ram_used_mb": 56.0078125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:35.975005"
+    },
+    {
+        "cpu_percent": 1.8554034800612649,
+        "ram_used_mb": 56.1875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:37.052934"
+    },
+    {
+        "cpu_percent": 1.9372256878814709,
+        "ram_used_mb": 56.203125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:38.085338"
+    },
+    {
+        "cpu_percent": 0.9753336168345836,
+        "ram_used_mb": 56.2109375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:39.110634"
+    },
+    {
+        "cpu_percent": 0.9548495157087328,
+        "ram_used_mb": 56.21875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:40.157920"
+    },
+    {
+        "cpu_percent": 1.9745294328262484,
+        "ram_used_mb": 56.21875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:41.170812"
+    },
+    {
+        "cpu_percent": 0.9765394694336864,
+        "ram_used_mb": 56.23046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:42.194844"
+    },
+    {
+        "cpu_percent": 1.9503760937496701,
+        "ram_used_mb": 56.234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:43.220285"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 56.234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:44.245898"
+    },
+    {
+        "cpu_percent": 1.9275848597264784,
+        "ram_used_mb": 56.265625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:45.283467"
+    },
+    {
+        "cpu_percent": 0.9480993547682022,
+        "ram_used_mb": 56.2734375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:46.338203"
+    },
+    {
+        "cpu_percent": 1.9499735891886225,
+        "ram_used_mb": 56.2734375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:47.363864"
+    },
+    {
+        "cpu_percent": 0.98643146776631,
+        "ram_used_mb": 56.27734375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:48.377617"
+    },
+    {
+        "cpu_percent": 0.9848590758591111,
+        "ram_used_mb": 56.2890625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:49.392986"
+    },
+    {
+        "cpu_percent": 0.9847688934536074,
+        "ram_used_mb": 56.2890625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:50.408459"
+    },
+    {
+        "cpu_percent": 1.9719291276571829,
+        "ram_used_mb": 56.2890625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:51.422694"
+    },
+    {
+        "cpu_percent": 1.9724301542491254,
+        "ram_used_mb": 56.34375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:52.436670"
+    },
+    {
+        "cpu_percent": 0.9862398098866046,
+        "ram_used_mb": 56.34765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:53.450622"
+    },
+    {
+        "cpu_percent": 1.970468767573924,
+        "ram_used_mb": 56.34765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:54.465610"
+    },
+    {
+        "cpu_percent": 0.9875036828477303,
+        "ram_used_mb": 56.34765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:55.478258"
+    },
+    {
+        "cpu_percent": 0.9870710337203982,
+        "ram_used_mb": 56.34765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:56.491357"
+    },
+    {
+        "cpu_percent": 0.9862809874083526,
+        "ram_used_mb": 56.36328125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:57.505272"
+    },
+    {
+        "cpu_percent": 1.9696275298166028,
+        "ram_used_mb": 56.36328125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:58.520694"
+    },
+    {
+        "cpu_percent": 1.9702736427884813,
+        "ram_used_mb": 56.375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:23:59.535780"
+    },
+    {
+        "cpu_percent": 0.9835762465620586,
+        "ram_used_mb": 56.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:00.552477"
+    },
+    {
+        "cpu_percent": 0.9869507408063638,
+        "ram_used_mb": 56.40625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:01.565694"
+    },
+    {
+        "cpu_percent": 0.9857150274733616,
+        "ram_used_mb": 56.41015625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:02.580192"
+    },
+    {
+        "cpu_percent": 1.9736780832981768,
+        "ram_used_mb": 56.44140625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:03.593528"
+    },
+    {
+        "cpu_percent": 1.9722407847438248,
+        "ram_used_mb": 56.44921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:04.607603"
+    },
+    {
+        "cpu_percent": 0.9843660929517378,
+        "ram_used_mb": 56.44921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:05.623482"
+    },
+    {
+        "cpu_percent": 1.9718893794011674,
+        "ram_used_mb": 56.453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:06.637746"
+    },
+    {
+        "cpu_percent": 0.9756675510287678,
+        "ram_used_mb": 56.4765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:07.662681"
+    },
+    {
+        "cpu_percent": 0.974784171835673,
+        "ram_used_mb": 56.4765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:08.688550"
+    },
+    {
+        "cpu_percent": 1.9313142181425325,
+        "ram_used_mb": 56.484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:09.724111"
+    },
+    {
+        "cpu_percent": 0.9750615009457418,
+        "ram_used_mb": 56.484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:10.749684"
+    },
+    {
+        "cpu_percent": 1.9692319935462048,
+        "ram_used_mb": 56.484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:11.765308"
+    },
+    {
+        "cpu_percent": 0.9754402807120541,
+        "ram_used_mb": 56.484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:12.790486"
+    },
+    {
+        "cpu_percent": 0.9746073318572795,
+        "ram_used_mb": 56.484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:13.816541"
+    },
+    {
+        "cpu_percent": 1.946018609485871,
+        "ram_used_mb": 56.484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:14.844287"
+    },
+    {
+        "cpu_percent": 1.941983217891682,
+        "ram_used_mb": 56.484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:15.874274"
+    },
+    {
+        "cpu_percent": 0.9741861986071555,
+        "ram_used_mb": 56.484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:16.900654"
+    },
+    {
+        "cpu_percent": 0.9742377764071938,
+        "ram_used_mb": 56.484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:17.927097"
+    },
+    {
+        "cpu_percent": 1.941605192857251,
+        "ram_used_mb": 56.48828125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:18.957293"
+    },
+    {
+        "cpu_percent": 1.9149295789829557,
+        "ram_used_mb": 56.5,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:20.001598"
+    },
+    {
+        "cpu_percent": 1.952642677986383,
+        "ram_used_mb": 56.515625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:21.025857"
+    },
+    {
+        "cpu_percent": 0.9752142473235412,
+        "ram_used_mb": 56.51953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:22.051266"
+    },
+    {
+        "cpu_percent": 1.9488261366692599,
+        "ram_used_mb": 56.51953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:23.077525"
+    },
+    {
+        "cpu_percent": 1.9491913355333825,
+        "ram_used_mb": 56.51953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:24.103591"
+    },
+    {
+        "cpu_percent": 0.9764107590037874,
+        "ram_used_mb": 56.51953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:25.127756"
+    },
+    {
+        "cpu_percent": 1.9507823849012056,
+        "ram_used_mb": 56.51953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:26.152986"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 56.53515625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:27.170986"
+    },
+    {
+        "cpu_percent": 1.9499197210576076,
+        "ram_used_mb": 56.53515625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:28.196674"
+    },
+    {
+        "cpu_percent": 2.888480211844983,
+        "ram_used_mb": 56.5390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:29.235277"
+    },
+    {
+        "cpu_percent": 0.9732505618374687,
+        "ram_used_mb": 56.5390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:30.262761"
+    },
+    {
+        "cpu_percent": 1.9396541680116242,
+        "ram_used_mb": 56.5390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:31.293872"
+    },
+    {
+        "cpu_percent": 0.9853985504380993,
+        "ram_used_mb": 56.5390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:32.308691"
+    },
+    {
+        "cpu_percent": 1.9312860294578724,
+        "ram_used_mb": 56.546875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:33.344270"
+    },
+    {
+        "cpu_percent": 0.972134008946159,
+        "ram_used_mb": 56.55859375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:34.372934"
+    },
+    {
+        "cpu_percent": 1.9434372010613372,
+        "ram_used_mb": 56.5625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:35.402039"
+    },
+    {
+        "cpu_percent": 1.934551034906768,
+        "ram_used_mb": 56.5625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:36.435875"
+    },
+    {
+        "cpu_percent": 1.9345249622500493,
+        "ram_used_mb": 56.5625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:37.469716"
+    },
+    {
+        "cpu_percent": 0.9637409002419887,
+        "ram_used_mb": 56.5625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:38.507339"
+    },
+    {
+        "cpu_percent": 1.9291833132292577,
+        "ram_used_mb": 56.5625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:39.544053"
+    },
+    {
+        "cpu_percent": 1.88646053723628,
+        "ram_used_mb": 56.5625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:40.604232"
+    },
+    {
+        "cpu_percent": 0.9689133005545127,
+        "ram_used_mb": 56.5625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:41.636317"
+    },
+    {
+        "cpu_percent": 1.9319444946563933,
+        "ram_used_mb": 56.57421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:42.671544"
+    },
+    {
+        "cpu_percent": 0.9657423282711355,
+        "ram_used_mb": 56.5859375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:43.707017"
+    },
+    {
+        "cpu_percent": 1.9306558543841266,
+        "ram_used_mb": 56.59765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:44.742934"
+    },
+    {
+        "cpu_percent": 1.9578354654118026,
+        "ram_used_mb": 56.62109375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:45.764590"
+    },
+    {
+        "cpu_percent": 1.9680188481097531,
+        "ram_used_mb": 56.640625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:46.780720"
+    },
+    {
+        "cpu_percent": 1.9454359906675742,
+        "ram_used_mb": 56.65234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:47.808773"
+    },
+    {
+        "cpu_percent": 1.9424674743374974,
+        "ram_used_mb": 56.65625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:48.838488"
+    },
+    {
+        "cpu_percent": 0.9789502236257078,
+        "ram_used_mb": 56.671875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:49.859888"
+    },
+    {
+        "cpu_percent": 2.944582705646628,
+        "ram_used_mb": 56.671875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:50.878716"
+    },
+    {
+        "cpu_percent": 0.9835780953809355,
+        "ram_used_mb": 56.68359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:51.895408"
+    },
+    {
+        "cpu_percent": 1.9502982774614237,
+        "ram_used_mb": 56.6875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:52.920892"
+    },
+    {
+        "cpu_percent": 1.9530570261206546,
+        "ram_used_mb": 56.6875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:53.944927"
+    },
+    {
+        "cpu_percent": 1.9466544029617716,
+        "ram_used_mb": 56.6875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:54.972331"
+    },
+    {
+        "cpu_percent": 0.9774063548101863,
+        "ram_used_mb": 56.6875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:55.995447"
+    },
+    {
+        "cpu_percent": 1.9724682348828282,
+        "ram_used_mb": 56.6875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:57.009407"
+    },
+    {
+        "cpu_percent": 0.9770382355248088,
+        "ram_used_mb": 56.6875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:58.032906"
+    },
+    {
+        "cpu_percent": 0.972402549528965,
+        "ram_used_mb": 56.6875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:24:59.061285"
+    },
+    {
+        "cpu_percent": 1.9332212241631983,
+        "ram_used_mb": 56.69140625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:00.095834"
+    },
+    {
+        "cpu_percent": 1.9113102634929713,
+        "ram_used_mb": 56.703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:01.142230"
+    },
+    {
+        "cpu_percent": 0.9869271276054405,
+        "ram_used_mb": 56.703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:02.155479"
+    },
+    {
+        "cpu_percent": 0.977092530680211,
+        "ram_used_mb": 56.703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:03.178923"
+    },
+    {
+        "cpu_percent": 1.8897266797182073,
+        "ram_used_mb": 56.703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:04.237278"
+    },
+    {
+        "cpu_percent": 1.9268107559312742,
+        "ram_used_mb": 56.703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:05.275261"
+    },
+    {
+        "cpu_percent": 1.9530771155247835,
+        "ram_used_mb": 56.703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:06.299288"
+    },
+    {
+        "cpu_percent": 1.9602130881494015,
+        "ram_used_mb": 56.71484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:07.319714"
+    },
+    {
+        "cpu_percent": 1.9692382036297928,
+        "ram_used_mb": 56.71484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:08.335203"
+    },
+    {
+        "cpu_percent": 1.9513006752197355,
+        "ram_used_mb": 56.71875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:09.360166"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 56.71875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:10.387368"
+    },
+    {
+        "cpu_percent": 1.9501393651487877,
+        "ram_used_mb": 56.734375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:11.412929"
+    },
+    {
+        "cpu_percent": 1.9719952331420427,
+        "ram_used_mb": 56.73828125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:12.427131"
+    },
+    {
+        "cpu_percent": 1.9381467107257762,
+        "ram_used_mb": 56.7421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:13.459045"
+    },
+    {
+        "cpu_percent": 1.9400675137342993,
+        "ram_used_mb": 56.75390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:14.489933"
+    },
+    {
+        "cpu_percent": 0.9662572624094512,
+        "ram_used_mb": 56.75390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:15.524857"
+    },
+    {
+        "cpu_percent": 1.9463838134853912,
+        "ram_used_mb": 56.7578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:16.552408"
+    },
+    {
+        "cpu_percent": 1.9660377903062194,
+        "ram_used_mb": 56.7578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:17.569686"
+    },
+    {
+        "cpu_percent": 1.924821612908115,
+        "ram_used_mb": 56.7578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:18.608745"
+    },
+    {
+        "cpu_percent": 1.9469592749849975,
+        "ram_used_mb": 56.7578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:19.635986"
+    },
+    {
+        "cpu_percent": 0.9769305641612355,
+        "ram_used_mb": 56.7578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:20.659595"
+    },
+    {
+        "cpu_percent": 2.9522430461812204,
+        "ram_used_mb": 56.7734375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:21.675772"
+    },
+    {
+        "cpu_percent": 1.9550465108354984,
+        "ram_used_mb": 56.77734375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:22.698774"
+    },
+    {
+        "cpu_percent": 0.9736807540496757,
+        "ram_used_mb": 56.77734375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:23.725801"
+    },
+    {
+        "cpu_percent": 1.927377110650735,
+        "ram_used_mb": 56.78125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:24.763481"
+    },
+    {
+        "cpu_percent": 1.9488700648014365,
+        "ram_used_mb": 56.78125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:25.789716"
+    },
+    {
+        "cpu_percent": 0.9825460126084099,
+        "ram_used_mb": 56.80078125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:26.807477"
+    },
+    {
+        "cpu_percent": 2.9598152682643804,
+        "ram_used_mb": 56.81640625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:27.821053"
+    },
+    {
+        "cpu_percent": 0.974410960674641,
+        "ram_used_mb": 56.83203125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:28.847308"
+    },
+    {
+        "cpu_percent": 1.9370877842424674,
+        "ram_used_mb": 56.84765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:29.879798"
+    },
+    {
+        "cpu_percent": 0.9746444928549645,
+        "ram_used_mb": 56.86328125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:30.905809"
+    },
+    {
+        "cpu_percent": 1.9679493570040778,
+        "ram_used_mb": 56.875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:31.922094"
+    },
+    {
+        "cpu_percent": 2.8622951271227444,
+        "ram_used_mb": 56.875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:32.970206"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 56.890625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:33.985078"
+    },
+    {
+        "cpu_percent": 3.8140543941277834,
+        "ram_used_mb": 56.90625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:35.033831"
+    },
+    {
+        "cpu_percent": 1.873822357923189,
+        "ram_used_mb": 56.921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:36.101167"
+    },
+    {
+        "cpu_percent": 2.443487939943998,
+        "ram_used_mb": 56.92578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:37.329073"
+    },
+    {
+        "cpu_percent": 1.9370597229294202,
+        "ram_used_mb": 56.92578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:38.361412"
+    },
+    {
+        "cpu_percent": 0.9613545755374564,
+        "ram_used_mb": 56.92578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:39.401607"
+    },
+    {
+        "cpu_percent": 1.9161479201329243,
+        "ram_used_mb": 56.92578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:40.445375"
+    },
+    {
+        "cpu_percent": 0.9590656383156648,
+        "ram_used_mb": 56.92578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:41.488056"
+    },
+    {
+        "cpu_percent": 1.9320097671641974,
+        "ram_used_mb": 56.92578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:42.523242"
+    },
+    {
+        "cpu_percent": 1.9736339937653442,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:43.536599"
+    },
+    {
+        "cpu_percent": 0.9642157494852994,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:44.573716"
+    },
+    {
+        "cpu_percent": 1.9466883360518143,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:45.601098"
+    },
+    {
+        "cpu_percent": 1.94079064647068,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:46.631608"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:47.646121"
+    },
+    {
+        "cpu_percent": 1.872331662287053,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:48.714303"
+    },
+    {
+        "cpu_percent": 1.9347127094325411,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:49.748049"
+    },
+    {
+        "cpu_percent": 1.9411088174527542,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:50.778393"
+    },
+    {
+        "cpu_percent": 0.9370221659986019,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:51.845598"
+    },
+    {
+        "cpu_percent": 1.8715377202523753,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:52.914244"
+    },
+    {
+        "cpu_percent": 1.9713731516517625,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:53.928761"
+    },
+    {
+        "cpu_percent": 0.973694670774943,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:54.955777"
+    },
+    {
+        "cpu_percent": 2.9168281901533306,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:55.984296"
+    },
+    {
+        "cpu_percent": 0.9844916234046904,
+        "ram_used_mb": 56.9296875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:57.000044"
+    },
+    {
+        "cpu_percent": 1.951720336745949,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:58.024779"
+    },
+    {
+        "cpu_percent": 0.985065782159473,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:25:59.039942"
+    },
+    {
+        "cpu_percent": 2.919130757193485,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:00.067643"
+    },
+    {
+        "cpu_percent": 0.9712785587181161,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:01.097218"
+    },
+    {
+        "cpu_percent": 1.964607272400037,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:02.115236"
+    },
+    {
+        "cpu_percent": 2.9257486956640757,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:03.140614"
+    },
+    {
+        "cpu_percent": 1.9626847261284952,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:04.159627"
+    },
+    {
+        "cpu_percent": 1.9512796037538565,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:05.184593"
+    },
+    {
+        "cpu_percent": 1.9499245377997858,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:06.210269"
+    },
+    {
+        "cpu_percent": 1.9457703697709297,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:07.238146"
+    },
+    {
+        "cpu_percent": 1.9461499551069874,
+        "ram_used_mb": 56.93359375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:08.265811"
+    },
+    {
+        "cpu_percent": 1.9682365374530928,
+        "ram_used_mb": 56.94140625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:09.281953"
+    },
+    {
+        "cpu_percent": 1.9460366374421247,
+        "ram_used_mb": 56.94140625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:10.309679"
+    },
+    {
+        "cpu_percent": 1.9407766041153758,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:11.340306"
+    },
+    {
+        "cpu_percent": 1.969687846235138,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:12.355580"
+    },
+    {
+        "cpu_percent": 1.944389516669761,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:13.384339"
+    },
+    {
+        "cpu_percent": 2.921101802503275,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:14.411191"
+    },
+    {
+        "cpu_percent": 2.9250480909830805,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:15.436822"
+    },
+    {
+        "cpu_percent": 1.9660047460805838,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:16.454109"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:17.469197"
+    },
+    {
+        "cpu_percent": 1.953514094807674,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:18.492994"
+    },
+    {
+        "cpu_percent": 1.9643624669187196,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:19.511137"
+    },
+    {
+        "cpu_percent": 0.9748749404107635,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:20.536908"
+    },
+    {
+        "cpu_percent": 0.9744054525935301,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:21.563174"
+    },
+    {
+        "cpu_percent": 1.9435190281604693,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:22.592237"
+    },
+    {
+        "cpu_percent": 1.9488954272224275,
+        "ram_used_mb": 56.9453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:23.618457"
+    },
+    {
+        "cpu_percent": 0.9863738078622157,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:24.632273"
+    },
+    {
+        "cpu_percent": 1.9478837471996178,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:25.659028"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:26.685107"
+    },
+    {
+        "cpu_percent": 1.9687369859391692,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:27.700981"
+    },
+    {
+        "cpu_percent": 1.9496464636932183,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:28.726812"
+    },
+    {
+        "cpu_percent": 0.9805395251633934,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:29.746766"
+    },
+    {
+        "cpu_percent": 1.9461445740976906,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:30.774327"
+    },
+    {
+        "cpu_percent": 0.9588220820632882,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:31.817273"
+    },
+    {
+        "cpu_percent": 1.9683599868498638,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:32.833347"
+    },
+    {
+        "cpu_percent": 0.977215378089556,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:33.856662"
+    },
+    {
+        "cpu_percent": 1.9609330734103216,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:34.876592"
+    },
+    {
+        "cpu_percent": 0.9739311596250442,
+        "ram_used_mb": 56.94921875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:35.903354"
+    },
+    {
+        "cpu_percent": 2.924047500919482,
+        "ram_used_mb": 56.953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:36.929327"
+    },
+    {
+        "cpu_percent": 1.949063607916476,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:37.955463"
+    },
+    {
+        "cpu_percent": 1.9031970653341432,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:39.006331"
+    },
+    {
+        "cpu_percent": 0.9834662719125364,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:40.023142"
+    },
+    {
+        "cpu_percent": 1.945471204901117,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:41.051164"
+    },
+    {
+        "cpu_percent": 1.9482514111984899,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:42.077726"
+    },
+    {
+        "cpu_percent": 0.9687272090669259,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:43.110008"
+    },
+    {
+        "cpu_percent": 0.9847805729153318,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:44.125464"
+    },
+    {
+        "cpu_percent": 1.9721341756712696,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:45.139592"
+    },
+    {
+        "cpu_percent": 1.9351522793985123,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:46.173104"
+    },
+    {
+        "cpu_percent": 0.8178176577976789,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:47.395875"
+    },
+    {
+        "cpu_percent": 2.918975642423283,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:48.423627"
+    },
+    {
+        "cpu_percent": 0.9741018113138326,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:49.450220"
+    },
+    {
+        "cpu_percent": 0.9723172171554254,
+        "ram_used_mb": 56.95703125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:50.478685"
+    },
+    {
+        "cpu_percent": 2.921983108691833,
+        "ram_used_mb": 56.9609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:51.505390"
+    },
+    {
+        "cpu_percent": 0.9713210234130665,
+        "ram_used_mb": 56.9609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:52.534915"
+    },
+    {
+        "cpu_percent": 1.947189009310889,
+        "ram_used_mb": 56.9609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:53.562033"
+    },
+    {
+        "cpu_percent": 1.9433543546918908,
+        "ram_used_mb": 56.9609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:54.591187"
+    },
+    {
+        "cpu_percent": 1.9684600561150425,
+        "ram_used_mb": 56.9609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:55.607208"
+    },
+    {
+        "cpu_percent": 1.9112412595874286,
+        "ram_used_mb": 56.9609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:56.653643"
+    },
+    {
+        "cpu_percent": 0.9709522412192173,
+        "ram_used_mb": 56.9609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:57.683566"
+    },
+    {
+        "cpu_percent": 1.9444343506632482,
+        "ram_used_mb": 56.9609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:58.712143"
+    },
+    {
+        "cpu_percent": 1.9463170025370093,
+        "ram_used_mb": 56.9609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:26:59.739721"
+    },
+    {
+        "cpu_percent": 1.9467920264022633,
+        "ram_used_mb": 56.9609375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:00.767057"
+    },
+    {
+        "cpu_percent": 0.9822556824167266,
+        "ram_used_mb": 56.96875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:01.785121"
+    },
+    {
+        "cpu_percent": 1.9687866328030847,
+        "ram_used_mb": 56.96875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:02.800970"
+    },
+    {
+        "cpu_percent": 2.8995579718595432,
+        "ram_used_mb": 56.96875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:03.835769"
+    },
+    {
+        "cpu_percent": 0.961965815077897,
+        "ram_used_mb": 56.96875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:04.875147"
+    },
+    {
+        "cpu_percent": 2.8318001036193343,
+        "ram_used_mb": 56.97265625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:05.934544"
+    },
+    {
+        "cpu_percent": 2.887357035831107,
+        "ram_used_mb": 56.97265625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:06.973713"
+    },
+    {
+        "cpu_percent": 2.8866629002489606,
+        "ram_used_mb": 56.9765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:08.012824"
+    },
+    {
+        "cpu_percent": 0.9536554337413162,
+        "ram_used_mb": 56.9765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:09.061419"
+    },
+    {
+        "cpu_percent": 1.918839443042529,
+        "ram_used_mb": 56.9765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:10.103839"
+    },
+    {
+        "cpu_percent": 2.9461529251453844,
+        "ram_used_mb": 56.9765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:11.121990"
+    },
+    {
+        "cpu_percent": 0.9708667207503243,
+        "ram_used_mb": 56.9765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:12.152003"
+    },
+    {
+        "cpu_percent": 1.9508949949514083,
+        "ram_used_mb": 56.9765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:13.177169"
+    },
+    {
+        "cpu_percent": 1.8978054196932885,
+        "ram_used_mb": 56.9765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:14.231019"
+    },
+    {
+        "cpu_percent": 0.9782896944762824,
+        "ram_used_mb": 56.9765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:15.253215"
+    },
+    {
+        "cpu_percent": 2.950468437819811,
+        "ram_used_mb": 56.9765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:16.269998"
+    },
+    {
+        "cpu_percent": 0.9837927853714991,
+        "ram_used_mb": 56.98046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:17.286475"
+    },
+    {
+        "cpu_percent": 1.968524573144654,
+        "ram_used_mb": 56.98046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:18.302460"
+    },
+    {
+        "cpu_percent": 1.9680871040945482,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:19.318676"
+    },
+    {
+        "cpu_percent": 0.9823496947332075,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:20.336650"
+    },
+    {
+        "cpu_percent": 1.96552151099074,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:21.354190"
+    },
+    {
+        "cpu_percent": 1.9679800129933578,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:22.370452"
+    },
+    {
+        "cpu_percent": 1.9586807347420576,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:23.391551"
+    },
+    {
+        "cpu_percent": 1.9627478237682299,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:24.410536"
+    },
+    {
+        "cpu_percent": 0.976218827794771,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:25.434891"
+    },
+    {
+        "cpu_percent": 1.9436319147140324,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:26.463892"
+    },
+    {
+        "cpu_percent": 1.959138764124384,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:27.484760"
+    },
+    {
+        "cpu_percent": 1.9558021495825952,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:28.507355"
+    },
+    {
+        "cpu_percent": 0.9699981462482657,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:29.538387"
+    },
+    {
+        "cpu_percent": 1.9487752675439982,
+        "ram_used_mb": 56.984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:30.564566"
+    },
+    {
+        "cpu_percent": 1.9714659966103043,
+        "ram_used_mb": 56.98828125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:31.579038"
+    },
+    {
+        "cpu_percent": 1.9681167696172939,
+        "ram_used_mb": 57.0078125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:32.595238"
+    },
+    {
+        "cpu_percent": 0.9755948521501134,
+        "ram_used_mb": 57.0078125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:33.620253"
+    },
+    {
+        "cpu_percent": 1.9714670571978672,
+        "ram_used_mb": 57.0078125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:34.634727"
+    },
+    {
+        "cpu_percent": 0.9751355178057133,
+        "ram_used_mb": 57.0078125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:35.660225"
+    },
+    {
+        "cpu_percent": 1.966331781439718,
+        "ram_used_mb": 57.0078125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:36.677347"
+    },
+    {
+        "cpu_percent": 1.9067024205763103,
+        "ram_used_mb": 57.01171875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:37.726281"
+    },
+    {
+        "cpu_percent": 1.944175338149985,
+        "ram_used_mb": 57.0234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:38.754995"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 57.0234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:39.781818"
+    },
+    {
+        "cpu_percent": 1.9487353915013435,
+        "ram_used_mb": 57.0234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:40.808122"
+    },
+    {
+        "cpu_percent": 1.972359250775108,
+        "ram_used_mb": 57.0234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:41.822135"
+    },
+    {
+        "cpu_percent": 0.9854893872863799,
+        "ram_used_mb": 57.0234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:42.836865"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 57.0234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:43.872356"
+    },
+    {
+        "cpu_percent": 2.9177774211320955,
+        "ram_used_mb": 57.02734375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:44.900536"
+    },
+    {
+        "cpu_percent": 1.9652506456952954,
+        "ram_used_mb": 57.046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:45.918217"
+    },
+    {
+        "cpu_percent": 0.9827268513357655,
+        "ram_used_mb": 57.046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:46.935798"
+    },
+    {
+        "cpu_percent": 0.9845402913684406,
+        "ram_used_mb": 57.046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:47.951498"
+    },
+    {
+        "cpu_percent": 0.9743519543179464,
+        "ram_used_mb": 57.046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:48.977818"
+    },
+    {
+        "cpu_percent": 2.9151296496691432,
+        "ram_used_mb": 57.046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:50.006935"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 57.046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:51.034944"
+    },
+    {
+        "cpu_percent": 1.8961577532652545,
+        "ram_used_mb": 57.046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:52.089710"
+    },
+    {
+        "cpu_percent": 0.9380739162174662,
+        "ram_used_mb": 57.08203125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:53.155722"
+    },
+    {
+        "cpu_percent": 2.9150296037028154,
+        "ram_used_mb": 57.09765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:54.184871"
+    },
+    {
+        "cpu_percent": 1.943021780207644,
+        "ram_used_mb": 57.09765625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:55.214196"
+    },
+    {
+        "cpu_percent": 0.9611516042901878,
+        "ram_used_mb": 57.1015625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:56.254614"
+    },
+    {
+        "cpu_percent": 1.9142956040456744,
+        "ram_used_mb": 57.1015625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:57.299383"
+    },
+    {
+        "cpu_percent": 2.8504853373506274,
+        "ram_used_mb": 57.1015625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:58.351993"
+    },
+    {
+        "cpu_percent": 0.9571914902972625,
+        "ram_used_mb": 57.1015625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:27:59.396558"
+    },
+    {
+        "cpu_percent": 1.939587791102776,
+        "ram_used_mb": 57.10546875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:00.427707"
+    },
+    {
+        "cpu_percent": 1.9423885248032475,
+        "ram_used_mb": 57.109375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:01.457377"
+    },
+    {
+        "cpu_percent": 0.9707780885723617,
+        "ram_used_mb": 57.109375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:02.487468"
+    },
+    {
+        "cpu_percent": 1.922954822970994,
+        "ram_used_mb": 57.11328125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:03.527533"
+    },
+    {
+        "cpu_percent": 1.9115866752251,
+        "ram_used_mb": 57.11328125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:04.573786"
+    },
+    {
+        "cpu_percent": 0.9705540521107913,
+        "ram_used_mb": 57.11328125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:05.604129"
+    },
+    {
+        "cpu_percent": 1.9422185983297182,
+        "ram_used_mb": 57.11328125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:06.633874"
+    },
+    {
+        "cpu_percent": 1.966360682865366,
+        "ram_used_mb": 57.12890625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:07.650990"
+    },
+    {
+        "cpu_percent": 0.9819165968268482,
+        "ram_used_mb": 57.140625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:08.669398"
+    },
+    {
+        "cpu_percent": 1.937498015149035,
+        "ram_used_mb": 57.140625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:09.701664"
+    },
+    {
+        "cpu_percent": 0.9688561418182466,
+        "ram_used_mb": 57.140625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:10.733801"
+    },
+    {
+        "cpu_percent": 1.944534320871231,
+        "ram_used_mb": 57.14453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:11.762333"
+    },
+    {
+        "cpu_percent": 0.9811060305167938,
+        "ram_used_mb": 57.14453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:12.781592"
+    },
+    {
+        "cpu_percent": 2.9077087632776286,
+        "ram_used_mb": 57.15234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:13.813329"
+    },
+    {
+        "cpu_percent": 0.971537568012877,
+        "ram_used_mb": 57.15625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:14.842627"
+    },
+    {
+        "cpu_percent": 1.9361259634841785,
+        "ram_used_mb": 57.16015625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:15.875614"
+    },
+    {
+        "cpu_percent": 1.9428601378248194,
+        "ram_used_mb": 57.171875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:16.905021"
+    },
+    {
+        "cpu_percent": 0.9835392509230833,
+        "ram_used_mb": 57.171875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:17.921759"
+    },
+    {
+        "cpu_percent": 1.9476119724465415,
+        "ram_used_mb": 57.171875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:18.948655"
+    },
+    {
+        "cpu_percent": 0.9602308865673844,
+        "ram_used_mb": 57.171875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:19.990077"
+    },
+    {
+        "cpu_percent": 1.9598211653538784,
+        "ram_used_mb": 57.17578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:21.010577"
+    },
+    {
+        "cpu_percent": 1.9666789941364293,
+        "ram_used_mb": 57.19140625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:22.027518"
+    },
+    {
+        "cpu_percent": 1.9669631483255043,
+        "ram_used_mb": 57.21484375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:23.044316"
+    },
+    {
+        "cpu_percent": 1.9647051899286339,
+        "ram_used_mb": 57.23046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:24.062278"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 57.23046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:25.076557"
+    },
+    {
+        "cpu_percent": 1.9668436056616476,
+        "ram_used_mb": 57.23828125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:26.093417"
+    },
+    {
+        "cpu_percent": 1.967602197719041,
+        "ram_used_mb": 57.2421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:27.109881"
+    },
+    {
+        "cpu_percent": 0.9844032934158319,
+        "ram_used_mb": 57.2421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:28.125728"
+    },
+    {
+        "cpu_percent": 1.9716571189923722,
+        "ram_used_mb": 57.2421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:29.140098"
+    },
+    {
+        "cpu_percent": 1.940141067064327,
+        "ram_used_mb": 57.2578125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:30.171076"
+    },
+    {
+        "cpu_percent": 0.9619922850569695,
+        "ram_used_mb": 57.265625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:31.210460"
+    },
+    {
+        "cpu_percent": 1.9424601343982475,
+        "ram_used_mb": 57.265625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:32.240085"
+    },
+    {
+        "cpu_percent": 0.9726513010680331,
+        "ram_used_mb": 57.26953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:33.268198"
+    },
+    {
+        "cpu_percent": 1.9455765053643308,
+        "ram_used_mb": 57.26953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:34.296178"
+    },
+    {
+        "cpu_percent": 0.9722783612300574,
+        "ram_used_mb": 57.26953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:35.324685"
+    },
+    {
+        "cpu_percent": 1.9464979884682685,
+        "ram_used_mb": 57.26953125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:36.352170"
+    },
+    {
+        "cpu_percent": 0.9809460371985209,
+        "ram_used_mb": 57.2890625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:37.371596"
+    },
+    {
+        "cpu_percent": 2.886695573810448,
+        "ram_used_mb": 57.3046875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:38.410846"
+    },
+    {
+        "cpu_percent": 0.9814217894752026,
+        "ram_used_mb": 57.31640625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:39.429777"
+    },
+    {
+        "cpu_percent": 1.9383666724808175,
+        "ram_used_mb": 57.3203125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:40.461572"
+    },
+    {
+        "cpu_percent": 1.945801782602367,
+        "ram_used_mb": 57.3203125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:41.489426"
+    },
+    {
+        "cpu_percent": 0.9824578682281543,
+        "ram_used_mb": 57.32421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:42.507281"
+    },
+    {
+        "cpu_percent": 0.9718381224731006,
+        "ram_used_mb": 57.32421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:43.536257"
+    },
+    {
+        "cpu_percent": 2.8917392865246376,
+        "ram_used_mb": 57.32421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:44.573702"
+    },
+    {
+        "cpu_percent": 0.9680888448030464,
+        "ram_used_mb": 57.32421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:45.606661"
+    },
+    {
+        "cpu_percent": 2.914437121615189,
+        "ram_used_mb": 57.32421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:46.636018"
+    },
+    {
+        "cpu_percent": 0.0,
+        "ram_used_mb": 57.32421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:47.653331"
+    },
+    {
+        "cpu_percent": 2.9453383731180014,
+        "ram_used_mb": 57.32421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:48.671885"
+    },
+    {
+        "cpu_percent": 0.9710838918708529,
+        "ram_used_mb": 57.32421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:49.701666"
+    },
+    {
+        "cpu_percent": 0.9725022547245668,
+        "ram_used_mb": 57.32421875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:50.729943"
+    },
+    {
+        "cpu_percent": 2.9514582898578094,
+        "ram_used_mb": 57.34375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:51.746380"
+    },
+    {
+        "cpu_percent": 0.9844241614167653,
+        "ram_used_mb": 57.35546875,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:52.762204"
+    },
+    {
+        "cpu_percent": 1.9443387495009488,
+        "ram_used_mb": 57.37109375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:53.790839"
+    },
+    {
+        "cpu_percent": 1.9414717349636352,
+        "ram_used_mb": 57.375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:54.820984"
+    },
+    {
+        "cpu_percent": 0.9622484510768785,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:55.860226"
+    },
+    {
+        "cpu_percent": 1.9339030874042447,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:56.894394"
+    },
+    {
+        "cpu_percent": 1.9641131730444457,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:57.912665"
+    },
+    {
+        "cpu_percent": 0.9409498571565478,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:28:58.975424"
+    },
+    {
+        "cpu_percent": 1.908728225786474,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:00.023239"
+    },
+    {
+        "cpu_percent": 1.94319480390255,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:01.052472"
+    },
+    {
+        "cpu_percent": 0.9710959467543143,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:02.082230"
+    },
+    {
+        "cpu_percent": 1.9681197142130706,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:03.098428"
+    },
+    {
+        "cpu_percent": 0.9635714405801669,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:04.136241"
+    },
+    {
+        "cpu_percent": 1.8769443701022606,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:05.201802"
+    },
+    {
+        "cpu_percent": 1.9200329546862163,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:06.243445"
+    },
+    {
+        "cpu_percent": 1.9406990336738594,
+        "ram_used_mb": 57.390625,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:07.274002"
+    },
+    {
+        "cpu_percent": 0.9695926232098087,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:08.305371"
+    },
+    {
+        "cpu_percent": 1.7996942624260837,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:09.416663"
+    },
+    {
+        "cpu_percent": 0.9814301656521516,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:10.435590"
+    },
+    {
+        "cpu_percent": 2.905618217808781,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:11.468068"
+    },
+    {
+        "cpu_percent": 0.9826584128783588,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:12.485722"
+    },
+    {
+        "cpu_percent": 2.9407258994845065,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:13.505870"
+    },
+    {
+        "cpu_percent": 0.9806457316594128,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:14.525615"
+    },
+    {
+        "cpu_percent": 1.9598309443434763,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:15.546110"
+    },
+    {
+        "cpu_percent": 0.9794786856836465,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:16.567057"
+    },
+    {
+        "cpu_percent": 2.9325596518241404,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:17.590156"
+    },
+    {
+        "cpu_percent": 1.9307565913286715,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:18.625922"
+    },
+    {
+        "cpu_percent": 0.970954531055742,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:19.655831"
+    },
+    {
+        "cpu_percent": 1.944449404651712,
+        "ram_used_mb": 57.39453125,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:20.684400"
+    },
+    {
+        "cpu_percent": 0.9600941926859893,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:21.725964"
+    },
+    {
+        "cpu_percent": 0.973736174760726,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:22.752933"
+    },
+    {
+        "cpu_percent": 1.9431751643242452,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:23.782179"
+    },
+    {
+        "cpu_percent": 1.9332505388367445,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:24.816711"
+    },
+    {
+        "cpu_percent": 1.9290538595494482,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:25.853484"
+    },
+    {
+        "cpu_percent": 1.93682106165419,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:26.886108"
+    },
+    {
+        "cpu_percent": 0.98149786296761,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:27.904960"
+    },
+    {
+        "cpu_percent": 1.964818338146424,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:28.922860"
+    },
+    {
+        "cpu_percent": 1.9466516554735456,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:29.950268"
+    },
+    {
+        "cpu_percent": 0.9788772016234739,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:30.971847"
+    },
+    {
+        "cpu_percent": 1.9413476661852787,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:32.002055"
+    },
+    {
+        "cpu_percent": 1.965573922000294,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:33.019571"
+    },
+    {
+        "cpu_percent": 0.9807550526336467,
+        "ram_used_mb": 57.3984375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:34.039197"
+    },
+    {
+        "cpu_percent": 2.9069974897145503,
+        "ram_used_mb": 57.40234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:35.071188"
+    },
+    {
+        "cpu_percent": 0.9694187005893392,
+        "ram_used_mb": 57.40234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:36.102740"
+    },
+    {
+        "cpu_percent": 1.9404844241780874,
+        "ram_used_mb": 57.40234375,
+        "gpu_vram_used_mb": 0,
+        "gpu_app_vram_used_mb": 0,
+        "gpu_util_percent": null,
+        "gpu_util_percent_by_device": [],
+        "gpu_version": [],
+        "timestamp": "2026-12-10T13:29:37.133400"
+    }
+]
