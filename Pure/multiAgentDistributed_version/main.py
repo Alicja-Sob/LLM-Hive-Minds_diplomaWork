@@ -98,7 +98,7 @@ async def handle_distributed_calculations(question,research,max_wait_seconds=180
             if elapsed > max_wait_seconds:
                 raise TimeoutError(f"Workers did not finish experiment {run_id}")
 
-            print( # TODO: FIX THIS MOST LIKELY!!
+            print(
                 f"Waiting for workers: "
                 f"{len(results)} successful, "
                 f"{failed_workers} failed, "
@@ -107,7 +107,6 @@ async def handle_distributed_calculations(question,research,max_wait_seconds=180
 
             await asyncio.sleep(1)
 
-        # MAJORITY VOTING USING SUCCESSFUL WORKERS ONLY
         vote_counts = Counter(final_results)
         majority_answer, majority_votes = vote_counts.most_common(1)[0]
         active_workers = len(final_results)
@@ -204,13 +203,11 @@ async def process_question_bank(input_file: str, output_file: str,metrics_file: 
                 })
 
             except Exception as e:
-                error_details = { # just trying to put 'e' in results json usually results in only empty string
+                error_details = {
                     "exception_type": type(e).__name__,
                     "message": str(e) or repr(e),
                     "traceback": traceback.format_exc()
                 }
-
-                #print(f"\nERROR processing question {idx + 1}")
 
                 print(f"ERROR processing question {idx + 1}: {type(e).__name__}: {e}")
                 traceback.print_exc()
@@ -245,9 +242,3 @@ if __name__ == "__main__":
     output_metrics = ( BASE_DIR / "Results"  / sv.MODEL_NAME_ONLY / sv.COMPUTER / sv.DATASET / f"{sv.DATASET}_main_metrics.json")
 
     asyncio.run(process_question_bank( str(input_bank),str(output_results),str(output_metrics)))
-
-
-# TODO: MAIN CANNOT FAIL ON INVALID FORMAT!!!!!!!!!!!! (idk if that was the issue but also.... it's hard to recreate to check)
-
-# exit code -1073741819 (0xC0000005)" might crash the whole thing - it's an issue but it's to do with monitoring the gpu (most likely)
-# can't really do anything to fix it (at least without completely changing how at least amd is monitored and i'm not doing it at this point

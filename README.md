@@ -10,7 +10,8 @@ and is now further developed for an engineering diploma at that university.
 * __Python__ - main programming language used for developing our system
 * __JSON__ - used for communication with Ollama API and for handling the question bank 
 * [__Ollama__](https://ollama.com/) - allows for the usage of local LLMs
-  * [__qwen3:7b__](https://ollama.com/library/qwen3)
+  * [__qwen3:8b__](https://ollama.com/library/qwen3)
+  * [__qwen3:4b__](https://ollama.com/library/qwen3)
 
 ## How to run the app
 

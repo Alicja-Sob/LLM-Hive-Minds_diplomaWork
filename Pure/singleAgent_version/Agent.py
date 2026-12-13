@@ -1,5 +1,4 @@
 import subprocess
-import requests
 import aiohttp
 
 OLLAMA_CHAT_URL = "http://localhost:11434/api/chat"

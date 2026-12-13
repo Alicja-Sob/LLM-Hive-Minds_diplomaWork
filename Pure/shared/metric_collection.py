@@ -65,7 +65,6 @@ def get_system_metrics():
     metrics["cpu_percent"] = cpu_percent
     metrics["ram_used_mb"] = sum(p.memory_info().rss for p in processes if p.is_running()) / (1024*1024)
 
-    # default variables
     metrics["gpu_vram_used_mb"] = 0 # total device vram
     metrics["gpu_app_vram_used_mb"] = 0 # vram for a process
     metrics["gpu_util_percent"] = None
@@ -74,7 +73,7 @@ def get_system_metrics():
 
     # handling NVIDIA
     try:
-        pynvml.nvmlInit() # if this fails the method will go on to try AMD version
+        pynvml.nvmlInit()
 
         for i in range(pynvml.nvmlDeviceGetCount()):
             handle = pynvml.nvmlDeviceGetHandleByIndex(i)
@@ -137,7 +136,6 @@ def get_system_metrics():
             print(f"AMD GPU monitoring error: {e}")
 
         finally:
-
             gpu_metrics = None
             gpu = None
             gpus = None
@@ -159,7 +157,6 @@ def get_system_metrics():
 
     metrics["timestamp"] = datetime.now().isoformat()
     return metrics
-
 
 
 async def metrics_logger(interval: float, metrics_list: list, stop_event: asyncio.Event):

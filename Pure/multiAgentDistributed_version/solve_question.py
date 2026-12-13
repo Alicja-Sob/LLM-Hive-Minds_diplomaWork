@@ -11,8 +11,7 @@ from prompts import *
 MAX_LOOPS = 3
 
 
-async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, shared_state: SharedState,
-                                max_tokens: int):
+async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, shared_state: SharedState, max_tokens: int):
     current_prompt = start_input
     have_final_answer = False
 
@@ -29,7 +28,6 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
 
             try:
                 data = json.loads(response)
-                #my_answer = data.get("final_answer", "#error")
                 my_answer = str(data.get("final_answer", "#error"))
                 my_thought = data.get("thought", "")
             except json.decoder.JSONDecodeError:
@@ -106,13 +104,7 @@ async def run_distributed_worker(worker_id: int, run_id: str, question: str, res
         print(f"Role: {role}")
         print(f"Model: {sv.MODEL}")
 
-    final_answer = await run_worker_autonomous(
-        worker_id=worker_id,
-        agent=agent,
-        start_input=start_input,
-        shared_state=shared_state,
-        max_tokens=16000
-    )
+    final_answer = await run_worker_autonomous(worker_id=worker_id, agent=agent,  start_input=start_input, shared_state=shared_state, max_tokens=16000)
 
     if sv.CONSOLE_LOGS:
         print(f"\n[Worker {worker_id}] FINAL RESULT SUBMISSION")

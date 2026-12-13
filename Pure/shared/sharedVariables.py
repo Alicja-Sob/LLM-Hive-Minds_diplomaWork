@@ -1,9 +1,5 @@
-# variables shared in all system version
-# collected in one global place to make running experiments easier
 import os
 
-#MODEL = "qwen3:1.7b"
-#MODEL = "phi4-mini-reasoning"
 #MODEL = "qwen3:4b"
 MODEL = "qwen3:8b"
 

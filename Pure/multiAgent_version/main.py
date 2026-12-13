@@ -70,7 +70,7 @@ async def process_question_bank(input_file: str, output_file: str, metrics_file:
                     "question": question_text,
                     "generated_answer": answer,
                     "is_correct": is_correct,
-                    "expected_answers": q.get("acceptable_answers", []), # acceptable answers contain correct answer in them
+                    "expected_answers": q.get("acceptable_answers", []),
                     "timestamp": datetime.now().isoformat()
                 })
             except Exception as e:

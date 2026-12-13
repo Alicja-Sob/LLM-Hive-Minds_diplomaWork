@@ -1,7 +1,5 @@
 import subprocess
 import time
-
-import requests
 import aiohttp
 import os
 
@@ -48,9 +46,6 @@ class Agent():
 
     def clear_history(self):
         self.history = [{"role": "system", "content": self.role}]
-
-    import time
-    import asyncio
 
     async def ollama_chat(self, temperature: float = 0.7, max_tokens: int = 16000):
         package = {

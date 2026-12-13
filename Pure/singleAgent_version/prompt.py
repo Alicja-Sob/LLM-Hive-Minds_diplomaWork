@@ -1,5 +1,3 @@
-# General calculator (for now still math based evaluation)
-
 SA_ROLE_PROMT = """
 You are a problem-solving specialist that solves problems and answers questions.
 

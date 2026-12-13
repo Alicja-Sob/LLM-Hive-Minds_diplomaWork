@@ -34,9 +34,7 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
 
         board = await shared_state.publish_and_wait(round_num, worker_id, my_answer, my_thought)
 
-
         all_answers = [info["answer"] for info in board.values()]
-
 
         vote_counts = Counter(all_answers)
         majority_answer, majority_votes = vote_counts.most_common(1)[0]
@@ -46,7 +44,6 @@ async def run_worker_autonomous(worker_id: int, agent: Agent, start_input: str, 
 
             if sv.CONSOLE_LOGS:
                 print(f"[Worker {worker_id}] I agree with majority ({my_answer}). End of work.")
-                #they now publish they old answer to shared state
                 have_final_answer = True
 
 

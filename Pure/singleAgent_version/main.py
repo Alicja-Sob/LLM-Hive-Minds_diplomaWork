@@ -172,7 +172,7 @@ async def process_question_bank(input_file: str,output_file: str,metrics_file: s
                 print(f"Correct: {is_correct}")
 
             except Exception as e:
-                error_details = {  # just trying to put 'e' in results json usually results in only empty string
+                error_details = {
                     "exception_type": type(e).__name__,
                     "message": str(e) or repr(e),
                     "traceback": traceback.format_exc()
@@ -213,5 +213,3 @@ if __name__ == "__main__":
     output_metrics = BASE_DIR / "Results" /sv.MODEL_NAME_ONLY /  sv.COMPUTER / sv.DATASET / f"{sv.DATASET}_metrics.json"
 
     asyncio.run(process_question_bank(str(input_bank),str(output_results),str(output_metrics)))
-
-# TODO: FIGURE OUT WHY METRICS ARE NOT GETTING CORRECTLY FOR  GPU????
